@@ -1,0 +1,447 @@
+{
+ "ch50:/home/ubuntu/Jasper/dev/workload/workloadd.sql": [
+  {
+   "q": 1,
+   "latency_s": 0.281,
+   "rows": 15,
+   "md5": "43915a8833",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 2,
+   "latency_s": 0.338,
+   "rows": 1740,
+   "md5": "85a48c5f68",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 3,
+   "latency_s": 0.426,
+   "rows": 4921,
+   "md5": "8287335983",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 4,
+   "latency_s": 0.324,
+   "rows": 11,
+   "md5": "05c6bc4d94",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 5,
+   "latency_s": 1.48,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 6,
+   "latency_s": 0.151,
+   "rows": 1,
+   "md5": "8a5f5cb1eb",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 7,
+   "latency_s": 1.283,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 8,
+   "latency_s": 0.657,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 9,
+   "latency_s": 12.574,
+   "rows": 25,
+   "md5": "80f6d74f32",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 10,
+   "latency_s": 1.324,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 11,
+   "latency_s": 0.113,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [],
+   "mpp": false
+  },
+  {
+   "q": 12,
+   "latency_s": 0.795,
+   "rows": 11,
+   "md5": "f5c7260c2e",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 13,
+   "latency_s": 0.208,
+   "rows": 50,
+   "md5": "5b564bf291",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 14,
+   "latency_s": 0.454,
+   "rows": 1,
+   "md5": "fd44bede8a",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 15,
+   "latency_s": 0.552,
+   "rows": 9999,
+   "md5": "c2527cfb4a",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 16,
+   "latency_s": 3.298,
+   "rows": 99974,
+   "md5": "d4d4c0d9d8",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 17,
+   "latency_s": 1.148,
+   "rows": 1,
+   "md5": "fd44bede8a",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 18,
+   "latency_s": 7.612,
+   "rows": 450000,
+   "md5": "da6fe0022c",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 19,
+   "latency_s": 0.241,
+   "rows": 1,
+   "md5": "3003c0e545",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 20,
+   "latency_s": 0.326,
+   "rows": 25,
+   "md5": "86ce52045a",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 21,
+   "latency_s": 29.635,
+   "rows": 396,
+   "md5": "3db5caa77b",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 22,
+   "latency_s": 0.047,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [
+    "tiflash",
+    "tikv"
+   ],
+   "mpp": true
+  }
+ ],
+ "ch50_test_np:sql/workloadd_rewrite_0325_casefixed.sql": [
+  {
+   "q": 1,
+   "latency_s": 0.443,
+   "rows": 15,
+   "md5": "43915a8833",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 2,
+   "latency_s": 1.278,
+   "rows": 1740,
+   "md5": "85a48c5f68",
+   "engines": [
+    "tiflash",
+    "tikv"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 3,
+   "latency_s": 1.449,
+   "rows": 4921,
+   "md5": "8287335983",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 4,
+   "latency_s": 0.575,
+   "rows": 11,
+   "md5": "05c6bc4d94",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 5,
+   "latency_s": 1.474,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [
+    "tiflash",
+    "tikv"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 6,
+   "latency_s": 0.26,
+   "rows": 1,
+   "md5": "8a5f5cb1eb",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 7,
+   "latency_s": 1.409,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 8,
+   "latency_s": 0.203,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [
+    "tiflash",
+    "tikv"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 9,
+   "latency_s": 13.851,
+   "rows": 25,
+   "md5": "80f6d74f32",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 10,
+   "latency_s": 1.309,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 11,
+   "latency_s": 0.122,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [],
+   "mpp": false
+  },
+  {
+   "q": 12,
+   "latency_s": 0.781,
+   "rows": 11,
+   "md5": "f5c7260c2e",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 13,
+   "latency_s": 0.092,
+   "rows": 50,
+   "md5": "5b564bf291",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 14,
+   "latency_s": 0.393,
+   "rows": 1,
+   "md5": "fd44bede8a",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 15,
+   "latency_s": 0.631,
+   "rows": 9999,
+   "md5": "c2527cfb4a",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 16,
+   "latency_s": 3.212,
+   "rows": 99974,
+   "md5": "d4d4c0d9d8",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 17,
+   "latency_s": 1.147,
+   "rows": 1,
+   "md5": "fd44bede8a",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 18,
+   "latency_s": 7.391,
+   "rows": 450000,
+   "md5": "da6fe0022c",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 19,
+   "latency_s": 0.182,
+   "rows": 1,
+   "md5": "3003c0e545",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 20,
+   "latency_s": 0.343,
+   "rows": 25,
+   "md5": "86ce52045a",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 21,
+   "latency_s": 19.234,
+   "rows": 396,
+   "md5": "3db5caa77b",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 22,
+   "latency_s": 0.024,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [
+    "tiflash",
+    "tikv"
+   ],
+   "mpp": true
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+ch50 workloadd.sql Q1 0.336 15 89db699b0a ['tiflash']
+ch50 workloadd.sql Q2 0.259 1740 85a48c5f68 ['tiflash']
+ch50 workloadd.sql Q3 0.603 4922 0c5bcedc2c ['tiflash']
+ch50 workloadd.sql Q4 0.43 11 05c6bc4d94 ['tiflash']
+ch50 workloadd.sql Q5 1.213 0 d751713988 ['tiflash']
+ch50 workloadd.sql Q6 0.33 1 8a5f5cb1eb ['tiflash']
+ch50 workloadd.sql Q7 1.112 0 d751713988 ['tiflash']
+ch50 workloadd.sql Q8 0.431 0 d751713988 ['tiflash']
+ch50 workloadd.sql Q9 8.655 25 80f6d74f32 ['tiflash']
+ch50 workloadd.sql Q10 0.692 0 d751713988 ['tiflash']
+ch50 workloadd.sql Q11 0.228 1 e580a7d1b4 []
+ch50 workloadd.sql Q12 0.742 11 f5c7260c2e ['tiflash']
+ch50 workloadd.sql Q13 0.152 50 56981db9bc ['tiflash']
+ch50 workloadd.sql Q14 0.431 1 4a7926c677 ['tiflash']
+ch50 workloadd.sql Q15 0.607 1 103299ef7c ['tiflash']
+ch50 workloadd.sql Q16 2.693 99974 d4d4c0d9d8 ['tiflash']
+ch50 workloadd.sql Q17 1.153 1 dfbe5ddb6c ['tiflash']
+ch50 workloadd.sql Q18 6.199 450000 da6fe0022c ['tiflash']
+ch50 workloadd.sql Q19 0.115 1 3003c0e545 ['tiflash']
+ch50 workloadd.sql Q20 0.442 25 86ce52045a ['tiflash']
+ch50 workloadd.sql Q21 14.974 396 3db5caa77b ['tiflash']
+ch50 workloadd.sql Q22 0.105 0 d751713988 ['tiflash', 'tikv']
+ch50_test workloadd_rewrite_0325_casefixed.sql Q1 0.086 15 43915a8833 ['tiflash']
+ch50_test workloadd_rewrite_0325_casefixed.sql Q2 0.422 1740 85a48c5f68 ['tiflash', 'tikv']
+ch50_test workloadd_rewrite_0325_casefixed.sql Q3 0.351 4921 8287335983 ['tiflash']
+ch50_test workloadd_rewrite_0325_casefixed.sql Q4 0.255 11 05c6bc4d94 ['tiflash']
+ch50_test workloadd_rewrite_0325_casefixed.sql Q5 0.928 0 d751713988 ['tiflash', 'tikv']
+ch50_test workloadd_rewrite_0325_casefixed.sql Q6 0.121 1 8a5f5cb1eb ['tiflash']
+ch50_test workloadd_rewrite_0325_casefixed.sql Q7 0.815 0 d751713988 ['tiflash']
+ch50_test workloadd_rewrite_0325_casefixed.sql Q8 0.177 0 d751713988 ['tiflash', 'tikv']
+ch50_test workloadd_rewrite_0325_casefixed.sql Q9 8.429 25 80f6d74f32 ['tiflash']
+ch50_test workloadd_rewrite_0325_casefixed.sql Q10 0.552 0 d751713988 ['tiflash']
+ch50_test workloadd_rewrite_0325_casefixed.sql Q11 0.109 0 d751713988 []
+ch50_test workloadd_rewrite_0325_casefixed.sql Q12 0.493 11 f5c7260c2e ['tiflash']
+ch50_test workloadd_rewrite_0325_casefixed.sql Q13 0.088 50 5b564bf291 ['tiflash']
+ch50_test workloadd_rewrite_0325_casefixed.sql Q14 0.139 1 fd44bede8a ['tiflash']
+ch50_test workloadd_rewrite_0325_casefixed.sql Q15 0.345 9999 c2527cfb4a ['tiflash']
+ch50_test workloadd_rewrite_0325_casefixed.sql Q16 2.417 99974 d4d4c0d9d8 ['tiflash']
+ch50_test workloadd_rewrite_0325_casefixed.sql Q17 0.749 1 fd44bede8a ['tiflash']
+ch50_test workloadd_rewrite_0325_casefixed.sql Q18 5.973 450000 da6fe0022c ['tiflash']
+ch50_test workloadd_rewrite_0325_casefixed.sql Q19 0.108 1 3003c0e545 ['tiflash']
+ch50_test workloadd_rewrite_0325_casefixed.sql Q20 0.116 25 86ce52045a ['tiflash']
+ch50_test workloadd_rewrite_0325_casefixed.sql Q21 15.179 396 3db5caa77b ['tiflash']
+ch50_test workloadd_rewrite_0325_casefixed.sql Q22 0.024 0 d751713988 ['tiflash', 'tikv']
+Q1     0.336s     15r 89db699b0a tiflash |   0.086s     15r 43915a8833 tiflash
+Q2     0.259s   1740r 85a48c5f68 tiflash |   0.422s   1740r 85a48c5f68 tiflash/tikv
+Q3     0.603s   4922r 0c5bcedc2c tiflash |   0.351s   4921r 8287335983 tiflash
+Q4     0.430s     11r 05c6bc4d94 tiflash |   0.255s     11r 05c6bc4d94 tiflash
+Q5     1.213s      0r d751713988 tiflash |   0.928s      0r d751713988 tiflash/tikv
+Q6     0.330s      1r 8a5f5cb1eb tiflash |   0.121s      1r 8a5f5cb1eb tiflash
+Q7     1.112s      0r d751713988 tiflash |   0.815s      0r d751713988 tiflash
+Q8     0.431s      0r d751713988 tiflash |   0.177s      0r d751713988 tiflash/tikv
+Q9     8.655s     25r 80f6d74f32 tiflash |   8.429s     25r 80f6d74f32 tiflash
+Q10    0.692s      0r d751713988 tiflash |   0.552s      0r d751713988 tiflash
+Q11    0.228s      1r e580a7d1b4  |   0.109s      0r d751713988 
+Q12    0.742s     11r f5c7260c2e tiflash |   0.493s     11r f5c7260c2e tiflash
+Q13    0.152s     50r 56981db9bc tiflash |   0.088s     50r 5b564bf291 tiflash
+Q14    0.431s      1r 4a7926c677 tiflash |   0.139s      1r fd44bede8a tiflash
+Q15    0.607s      1r 103299ef7c tiflash |   0.345s   9999r c2527cfb4a tiflash
+Q16    2.693s  99974r d4d4c0d9d8 tiflash |   2.417s  99974r d4d4c0d9d8 tiflash
+Q17    1.153s      1r dfbe5ddb6c tiflash |   0.749s      1r fd44bede8a tiflash
+Q18    6.199s 450000r da6fe0022c tiflash |   5.973s 450000r da6fe0022c tiflash
+Q19    0.115s      1r 3003c0e545 tiflash |   0.108s      1r 3003c0e545 tiflash
+Q20    0.442s     25r 86ce52045a tiflash |   0.116s     25r 86ce52045a tiflash
+Q21   14.974s    396r 3db5caa77b tiflash |  15.179s    396r 3db5caa77b tiflash
+Q22    0.105s      0r d751713988 tiflash/tikv |   0.024s      0r d751713988 tiflash/tikv

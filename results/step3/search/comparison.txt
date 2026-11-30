@@ -1,0 +1,118 @@
+run                        reward depth  wall_s   cpu_s  load1 layout_md5 #split #partitioned
+meta_seed1             -1011.4294    14   270.4   176.6   15.3 96e38f03       7     7
+meta_seed1_repeat      -1011.4294    14   182.7   166.8   10.5 96e38f03       7     7
+meta_seed2              -774.5937    15   221.0   190.4   13.5 128be4b2       6     4
+meta_seed3              -287.9262    12   189.3   173.1   13.5 654b7242       7     5
+metacard_seed1         -6151.1277    14   212.1   163.0   15.5 47393d55       4     3
+metacard_seed2         -6636.9572    14   165.3   150.6   13.0 e2ac7167       7     7
+metacard_seed3         -6245.9248    16   252.8   203.1   13.0 dcf26694       6     6
+upstream4wh_seed1       2166.8402    18   179.1     nan    nan 82ceae2a       9     5
+
+== customer
+   meta_seed1             split=True  row_only=['c_middle'] pk=[] rpk=[]
+   meta_seed1_repeat      split=True  row_only=['c_middle'] pk=[] rpk=[]
+   meta_seed2             split=True  row_only=['c_state', 'c_balance', 'c_ytd_payment'] pk=[] rpk=['c_payment_cnt', 'c_d_id']
+   meta_seed3             split=False row_only=[] pk=[] rpk=['c_w_id']
+   metacard_seed1         split=False row_only=[] pk=[] rpk=['c_payment_cnt', 'c_w_id']
+   metacard_seed2         split=True  row_only=['c_ytd_payment'] pk=[] rpk=['c_id']
+   metacard_seed3         split=False row_only=[] pk=[] rpk=['c_d_id']
+   upstream4wh_seed1      split=True  row_only=['c_city', 'c_delivery_cnt'] pk=[] rpk=[]
+== district
+   meta_seed1             split=False row_only=[] pk=[] rpk=['d_next_o_id']
+   meta_seed1_repeat      split=False row_only=[] pk=[] rpk=['d_next_o_id']
+   meta_seed2             split=True  row_only=['d_name', 'd_street_2', 'd_next_o_id'] pk=['d_next_o_id'] rpk=[]
+   meta_seed3             split=True  row_only=['d_name', 'd_city', 'd_zip'] pk=[] rpk=[]
+   metacard_seed1         split=False row_only=[] pk=[] rpk=[]
+   metacard_seed2         split=True  row_only=['d_next_o_id'] pk=['d_next_o_id'] rpk=[]
+   metacard_seed3         split=False row_only=[] pk=[] rpk=[]
+   upstream4wh_seed1      split=True  row_only=['d_state'] pk=[] rpk=[]
+== history
+   meta_seed1             split=False row_only=[] pk=[] rpk=['h_date', 'h_c_id']
+   meta_seed1_repeat      split=False row_only=[] pk=[] rpk=['h_date', 'h_c_id']
+   meta_seed2             split=True  row_only=['h_date', 'h_amount'] pk=[] rpk=[]
+   meta_seed3             split=True  row_only=['h_d_id'] pk=['h_d_id'] rpk=[]
+   metacard_seed1         split=False row_only=[] pk=[] rpk=[]
+   metacard_seed2         split=False row_only=[] pk=[] rpk=['h_c_d_id', 'h_c_id']
+   metacard_seed3         split=True  row_only=['h_c_id', 'h_data'] pk=['h_c_id'] rpk=['h_d_id']
+   upstream4wh_seed1      split=True  row_only=['h_d_id', 'h_w_id'] pk=[] rpk=[]
+== item
+   meta_seed1             split=True  row_only=['i_name'] pk=[] rpk=['i_im_id']
+   meta_seed1_repeat      split=True  row_only=['i_name'] pk=[] rpk=['i_im_id']
+   meta_seed2             split=True  row_only=['i_im_id', 'i_data'] pk=[] rpk=[]
+   meta_seed3             split=False row_only=[] pk=[] rpk=['i_im_id']
+   metacard_seed1         split=True  row_only=['i_id', 'i_im_id'] pk=[] rpk=[]
+   metacard_seed2         split=False row_only=[] pk=[] rpk=[]
+   metacard_seed3         split=True  row_only=['i_id', 'i_im_id', 'i_name', 'i_price'] pk=['i_im_id', 'i_id'] rpk=[]
+   upstream4wh_seed1      split=True  row_only=['i_name', 'i_price'] pk=[] rpk=['i_im_id']
+== nation
+   meta_seed1             split=True  row_only=['n_nationkey'] pk=[] rpk=[]
+   meta_seed1_repeat      split=True  row_only=['n_nationkey'] pk=[] rpk=[]
+   meta_seed2             split=False row_only=[] pk=[] rpk=[]
+   meta_seed3             split=False row_only=[] pk=[] rpk=[]
+   metacard_seed1         split=True  row_only=['n_nationkey'] pk=[] rpk=[]
+   metacard_seed2         split=True  row_only=['n_name'] pk=[] rpk=[]
+   metacard_seed3         split=False row_only=[] pk=[] rpk=[]
+   upstream4wh_seed1      split=False row_only=[] pk=[] rpk=[]
+== new_order
+   meta_seed1             split=False row_only=[] pk=[] rpk=[]
+   meta_seed1_repeat      split=False row_only=[] pk=[] rpk=[]
+   meta_seed2             split=False row_only=[] pk=[] rpk=[]
+   meta_seed3             split=True  row_only=['no_d_id'] pk=['no_d_id'] rpk=[]
+   metacard_seed1         split=False row_only=[] pk=[] rpk=[]
+   metacard_seed2         split=False row_only=[] pk=[] rpk=[]
+   metacard_seed3         split=True  row_only=['no_d_id'] pk=['no_d_id'] rpk=[]
+   upstream4wh_seed1      split=True  row_only=['no_o_id'] pk=[] rpk=[]
+== order_line
+   meta_seed1             split=False row_only=[] pk=[] rpk=['ol_delivery_d']
+   meta_seed1_repeat      split=False row_only=[] pk=[] rpk=['ol_delivery_d']
+   meta_seed2             split=True  row_only=['ol_o_id'] pk=[] rpk=['ol_delivery_d']
+   meta_seed3             split=False row_only=[] pk=[] rpk=['ol_delivery_d']
+   metacard_seed1         split=False row_only=[] pk=[] rpk=['ol_delivery_d']
+   metacard_seed2         split=False row_only=[] pk=[] rpk=['ol_d_id', 'ol_delivery_d']
+   metacard_seed3         split=False row_only=[] pk=[] rpk=['ol_delivery_d']
+   upstream4wh_seed1      split=False row_only=[] pk=[] rpk=['ol_o_id', 'ol_delivery_d']
+== orders
+   meta_seed1             split=True  row_only=['o_d_id'] pk=[] rpk=['o_ol_cnt']
+   meta_seed1_repeat      split=True  row_only=['o_d_id'] pk=[] rpk=['o_ol_cnt']
+   meta_seed2             split=False row_only=[] pk=[] rpk=[]
+   meta_seed3             split=True  row_only=['o_ol_cnt'] pk=[] rpk=[]
+   metacard_seed1         split=False row_only=[] pk=[] rpk=[]
+   metacard_seed2         split=True  row_only=['o_all_local'] pk=['o_all_local'] rpk=['o_d_id']
+   metacard_seed3         split=True  row_only=['o_w_id'] pk=[] rpk=[]
+   upstream4wh_seed1      split=True  row_only=['o_ol_cnt'] pk=['o_ol_cnt'] rpk=['o_entry_d']
+== region
+   meta_seed1             split=False row_only=[] pk=[] rpk=[]
+   meta_seed1_repeat      split=False row_only=[] pk=[] rpk=[]
+   meta_seed2             split=True  row_only=['r_regionkey'] pk=['r_regionkey'] rpk=[]
+   meta_seed3             split=True  row_only=['r_regionkey'] pk=[] rpk=[]
+   metacard_seed1         split=False row_only=[] pk=[] rpk=[]
+   metacard_seed2         split=True  row_only=['r_regionkey'] pk=['r_regionkey'] rpk=[]
+   metacard_seed3         split=False row_only=[] pk=[] rpk=[]
+   upstream4wh_seed1      split=False row_only=[] pk=[] rpk=[]
+== stock
+   meta_seed1             split=True  row_only=['s_dist_01'] pk=[] rpk=[]
+   meta_seed1_repeat      split=True  row_only=['s_dist_01'] pk=[] rpk=[]
+   meta_seed2             split=False row_only=[] pk=[] rpk=[]
+   meta_seed3             split=True  row_only=['s_dist_06'] pk=[] rpk=[]
+   metacard_seed1         split=False row_only=[] pk=[] rpk=['s_order_cnt', 's_w_id']
+   metacard_seed2         split=True  row_only=['s_dist_09'] pk=[] rpk=['s_i_id']
+   metacard_seed3         split=True  row_only=['s_remote_cnt'] pk=[] rpk=['s_i_id', 's_w_id']
+   upstream4wh_seed1      split=True  row_only=['s_remote_cnt'] pk=['s_remote_cnt'] rpk=[]
+== supplier
+   meta_seed1             split=True  row_only=['s_nationkey'] pk=[] rpk=['s_suppkey']
+   meta_seed1_repeat      split=True  row_only=['s_nationkey'] pk=[] rpk=['s_suppkey']
+   meta_seed2             split=False row_only=[] pk=[] rpk=[]
+   meta_seed3             split=True  row_only=['s_comment'] pk=[] rpk=[]
+   metacard_seed1         split=True  row_only=['s_address', 's_nationkey'] pk=[] rpk=[]
+   metacard_seed2         split=False row_only=[] pk=[] rpk=[]
+   metacard_seed3         split=False row_only=[] pk=[] rpk=[]
+   upstream4wh_seed1      split=True  row_only=['s_name', 's_comment'] pk=[] rpk=[]
+== warehouse
+   meta_seed1             split=True  row_only=['w_id'] pk=['w_id'] rpk=[]
+   meta_seed1_repeat      split=True  row_only=['w_id'] pk=['w_id'] rpk=[]
+   meta_seed2             split=False row_only=[] pk=[] rpk=[]
+   meta_seed3             split=False row_only=[] pk=[] rpk=[]
+   metacard_seed1         split=True  row_only=['w_id', 'w_street_1', 'w_state', 'w_zip'] pk=[] rpk=[]
+   metacard_seed2         split=True  row_only=['w_street_2'] pk=[] rpk=[]
+   metacard_seed3         split=True  row_only=['w_street_2'] pk=[] rpk=[]
+   upstream4wh_seed1      split=True  row_only=['w_ytd'] pk=[] rpk=['w_id']

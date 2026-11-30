@@ -1,0 +1,18 @@
+TABLE_SCHEMA	tikv_size_mb_approx	keys_
+ch	505	2564034
+ch_tidb	548	2704606
+ch_test	1203	9534783
+ch50_row	7012	33054133
+ch50_test_np	8453	62957674
+ch_test_np	937	6952851
+ch_own	713	5067206
+ch50	8648	44949326
+TIDB_DATABASE	tiflash_mb
+ch_test_np	229
+ch_own	424
+ch50	5344
+ch50_test_np	2710
+smoke	0
+ch	439
+ch_tidb	442
+ch_test	184

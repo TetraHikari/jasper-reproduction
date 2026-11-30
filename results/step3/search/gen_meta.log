@@ -1,0 +1,2 @@
+{"customer": 1500000, "district": 500, "history": 1500000, "item": 100000, "nation": 25, "new_order": 450000, "order_line": 14998420, "orders": 1500000, "region": 5, "stock": 5000000, "supplier": 10000, "warehouse": 50}
+shadow estimator written to /home/ubuntu/Jasper-repro/shadow/ch50_meta/estimator

@@ -1,0 +1,26 @@
+created ch_test_np.customer_part1 cols=12 part=[] tiflash=False load=1.9s
+created ch_test_np.customer_part2 cols=12 part=[] tiflash=True load=2.9s
+created ch_test_np.district_part1 cols=9 part=[] tiflash=False load=0.0s
+created ch_test_np.district_part2 cols=4 part=[] tiflash=True load=0.1s
+created ch_test_np.history_part1 cols=7 part=[] tiflash=False load=2.5s
+created ch_test_np.history_part2 cols=7 part=[] tiflash=True load=2.6s
+created ch_test_np.item_part1 cols=2 part=[] tiflash=False load=0.7s
+created ch_test_np.item_part2 cols=4 part=[] tiflash=True load=1.0s
+created ch_test_np.nation_part1 cols=2 part=[] tiflash=False load=0.0s
+created ch_test_np.nation_part2 cols=3 part=[] tiflash=True load=0.1s
+created ch_test_np.new_order_part1 cols=3 part=[] tiflash=False load=0.3s
+created ch_test_np.new_order_part2 cols=3 part=[] tiflash=True load=0.4s
+created ch_test_np.order_line_part1 cols=4 part=[] tiflash=False load=10.6s
+created ch_test_np.order_line_part2 cols=10 part=[] tiflash=True load=14.7s
+created ch_test_np.orders_part1 cols=3 part=[] tiflash=False load=1.4s
+created ch_test_np.orders_part2 cols=8 part=[] tiflash=True load=2.4s
+created ch_test_np.region_part1 cols=3 part=[] tiflash=False load=0.0s
+created ch_test_np.region_part2 cols=1 part=[] tiflash=True load=0.1s
+created ch_test_np.stock_part1 cols=13 part=[] tiflash=False load=8.2s
+created ch_test_np.stock_part2 cols=6 part=[] tiflash=True load=3.8s
+created ch_test_np.supplier_part1 cols=2 part=[] tiflash=False load=0.1s
+created ch_test_np.supplier_part2 cols=6 part=[] tiflash=True load=0.2s
+created ch_test_np.warehouse_part1 cols=8 part=[] tiflash=False load=0.0s
+created ch_test_np.warehouse_part2 cols=2 part=[] tiflash=True load=0.1s
+TiFlash replicas available after 5s
+ANALYZE done

@@ -1,0 +1,106 @@
+[Sun Nov 29 13:18:20 2026] SegmentReader invoked oom-killer: gfp_mask=0x140cca(GFP_HIGHUSER_MOVABLE|__GFP_COMP), order=0, oom_score_adj=0
+[Sun Nov 29 13:18:20 2026] CPU: 5 PID: 8042 Comm: SegmentReader Not tainted 6.8.0-1070-aws #76~22.04.1-Ubuntu
+[Sun Nov 29 13:18:20 2026] Hardware name: Amazon EC2 m6i.2xlarge/, BIOS 1.0 10/16/2017
+[Sun Nov 29 13:18:20 2026] Call Trace:
+[Sun Nov 29 13:18:20 2026]  <TASK>
+[Sun Nov 29 13:18:20 2026]  dump_stack_lvl+0x76/0xa0
+[Sun Nov 29 13:18:20 2026]  dump_stack+0x10/0x20
+[Sun Nov 29 13:18:20 2026]  dump_header+0x49/0x220
+[Sun Nov 29 13:18:20 2026]  oom_kill_process+0x116/0x270
+[Sun Nov 29 13:18:20 2026]  ? oom_evaluate_task+0x143/0x1e0
+[Sun Nov 29 13:18:20 2026]  out_of_memory+0x103/0x330
+[Sun Nov 29 13:18:20 2026]  __alloc_pages_may_oom+0x112/0x1e0
+[Sun Nov 29 13:18:20 2026]  __alloc_pages_slowpath.constprop.0+0x464/0xa80
+[Sun Nov 29 13:18:20 2026]  __alloc_pages+0x304/0x330
+[Sun Nov 29 13:18:20 2026]  alloc_pages_mpol+0x91/0x200
+[Sun Nov 29 13:18:20 2026]  ? xas_load+0x4c/0x60
+[Sun Nov 29 13:18:20 2026]  alloc_pages+0x5b/0xd0
+[Sun Nov 29 13:18:20 2026]  folio_alloc+0x15/0x40
+[Sun Nov 29 13:18:20 2026]  filemap_alloc_folio+0x31/0x40
+[Sun Nov 29 13:18:20 2026]  __filemap_get_folio+0x199/0x2f0
+[Sun Nov 29 13:18:20 2026]  filemap_fault+0x46a/0x870
+[Sun Nov 29 13:18:20 2026]  __do_fault+0x3d/0x190
+[Sun Nov 29 13:18:20 2026]  do_read_fault+0x114/0x1e0
+[Sun Nov 29 13:18:20 2026]  do_fault+0xe8/0x250
+[Sun Nov 29 13:18:20 2026]  handle_pte_fault+0x74/0x1c0
+[Sun Nov 29 13:18:20 2026]  __handle_mm_fault+0x585/0x790
+[Sun Nov 29 13:18:20 2026]  handle_mm_fault+0x17f/0x380
+[Sun Nov 29 13:18:20 2026]  do_user_addr_fault+0x1f0/0x6a0
+[Sun Nov 29 13:18:20 2026]  exc_page_fault+0x83/0x190
+[Sun Nov 29 13:18:20 2026]  asm_exc_page_fault+0x27/0x30
+[Sun Nov 29 13:18:20 2026] RIP: 0033:0x8f65b20
+[Sun Nov 29 13:18:20 2026] Code: Unable to access opcode bytes at 0x8f65af6.
+[Sun Nov 29 13:18:20 2026] RSP: 002b:00007d37c3daba28 EFLAGS: 00010246
+[Sun Nov 29 13:18:20 2026] RAX: 0000000000000038 RBX: 00007d37c3dd9b00 RCX: 0000000000000038
+[Sun Nov 29 13:18:20 2026] RDX: 0000000000080000 RSI: 0000000000000000 RDI: 00007d37c3dd9b00
+[Sun Nov 29 13:18:20 2026] RBP: 00007d37c3dabac0 R08: 0000000000000000 R09: 0000000000080000
+[Sun Nov 29 13:18:20 2026] R10: 00007d37c3dd9e58 R11: aaaaaaaaaaaaaaab R12: 0000000000000038
+[Sun Nov 29 13:18:20 2026] R13: 0000000000000038 R14: 0000000000080000 R15: 0000000000000000
+[Sun Nov 29 13:18:20 2026]  </TASK>
+[Sun Nov 29 13:18:20 2026] Mem-Info:
+[Sun Nov 29 13:18:20 2026] active_anon:4993596 inactive_anon:2906683 isolated_anon:0
+[Sun Nov 29 13:18:20 2026] Node 0 active_anon:19974384kB inactive_anon:11626732kB active_file:0kB inactive_file:1752kB unevictable:44032kB isolated(anon):0kB isolated(file):0kB mapped:9768kB dirty:248kB writeback:324kB shmem:2788kB shmem_thp:0kB shmem_pmdmapped:0kB anon_thp:4096kB writeback_tmp:0kB kernel_stack:25068kB pagetables:113948kB sec_pagetables:0kB all_unreclaimable? no
+[Sun Nov 29 13:18:20 2026] Node 0 DMA free:11264kB boost:0kB min:32kB low:44kB high:56kB reserved_highatomic:0KB active_anon:0kB inactive_anon:0kB active_file:0kB inactive_file:0kB unevictable:0kB writepending:0kB present:15996kB managed:15360kB mlocked:0kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:0kB
+[Sun Nov 29 13:18:20 2026] lowmem_reserve[]: 0 2931 31478 31478 31478
+[Sun Nov 29 13:18:20 2026] Node 0 DMA32 free:120792kB boost:0kB min:6372kB low:9416kB high:12460kB reserved_highatomic:0KB active_anon:1302968kB inactive_anon:1613684kB active_file:368kB inactive_file:0kB unevictable:0kB writepending:316kB present:3125680kB managed:3059992kB mlocked:0kB bounce:0kB free_pcp:268kB local_pcp:0kB free_cma:0kB
+[Sun Nov 29 13:18:20 2026] lowmem_reserve[]: 0 0 28546 28546 28546
+[Sun Nov 29 13:18:20 2026] Node 0 Normal free:61048kB boost:0kB min:61176kB low:90404kB high:119632kB reserved_highatomic:0KB active_anon:18671416kB inactive_anon:10013048kB active_file:292kB inactive_file:1392kB unevictable:44032kB writepending:604kB present:29851648kB managed:29238652kB mlocked:27624kB bounce:0kB free_pcp:248kB local_pcp:0kB free_cma:0kB
+[Sun Nov 29 13:18:20 2026] lowmem_reserve[]: 0 0 0 0 0
+[Sun Nov 29 13:18:20 2026] Node 0 DMA: 0*4kB 0*8kB 0*16kB 0*32kB 0*64kB 0*128kB 0*256kB 0*512kB 1*1024kB (U) 1*2048kB (M) 2*4096kB (M) = 11264kB
+[Sun Nov 29 13:18:20 2026] Node 0 DMA32: 76*4kB (UME) 111*8kB (UME) 542*16kB (UME) 477*32kB (UME) 379*64kB (UME) 214*128kB (UME) 71*256kB (UME) 26*512kB (UME) 12*1024kB (UME) 0*2048kB 0*4096kB = 120552kB
+[Sun Nov 29 13:18:20 2026] Node 0 Normal: 1974*4kB (UME) 873*8kB (UE) 1493*16kB (UME) 368*32kB (UME) 116*64kB (UME) 21*128kB (M) 3*256kB (M) 0*512kB 0*1024kB 0*2048kB 0*4096kB = 61424kB
+[Sun Nov 29 13:18:20 2026] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+[Sun Nov 29 13:18:20 2026] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+[Sun Nov 29 13:18:20 2026] 7210 total pagecache pages
+[Sun Nov 29 13:18:20 2026] 0 pages in swap cache
+[Sun Nov 29 13:18:20 2026] Free swap  = 0kB
+[Sun Nov 29 13:18:20 2026] Total swap = 0kB
+[Sun Nov 29 13:18:20 2026] 8248331 pages RAM
+[Sun Nov 29 13:18:20 2026] 0 pages HighMem/MovableOnly
+[Sun Nov 29 13:18:20 2026] 169830 pages reserved
+[Sun Nov 29 13:18:20 2026] 0 pages hwpoisoned
+[Sun Nov 29 13:18:20 2026] Tasks state (memory values in pages):
+[Sun Nov 29 13:18:20 2026] [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+[Sun Nov 29 13:18:20 2026] [    177]     0   177    11972     1088      224      864         0   114688        0          -250 systemd-journal
+[Sun Nov 29 13:18:20 2026] [    219]     0   219    72330     6816     4608     2208         0   118784        0         -1000 multipathd
+[Sun Nov 29 13:18:20 2026] [    223]     0   223     5753     1138      416      722         0    69632        0         -1000 systemd-udevd
+[Sun Nov 29 13:18:20 2026] [    431]   100   431     4069     1056      256      800         0    73728        0             0 systemd-network
+[Sun Nov 29 13:18:20 2026] [    433]   101   433     6423     1920     1088      832         0    98304        0             0 systemd-resolve
+[Sun Nov 29 13:18:20 2026] [    529]     0   529      704      512       32      480         0    45056        0             0 acpid
+[Sun Nov 29 13:18:20 2026] [    532]     0   532     1822      640       32      608         0    57344        0             0 cron
+[Sun Nov 29 13:18:20 2026] [    533]   102   533     2166      992       96      896         0    57344        0          -900 dbus-daemon
+[Sun Nov 29 13:18:20 2026] [    542]     0   542    20696      928       64      864         0    73728        0             0 irqbalance
+[Sun Nov 29 13:18:20 2026] [    543]     0   543     8279     3134     2174      960         0   110592        0             0 networkd-dispat
+[Sun Nov 29 13:18:20 2026] [    545]   104   545    55603     1216      320      896         0    81920        0             0 rsyslogd
+[Sun Nov 29 13:18:20 2026] [    549]     0   549   574597     4370     3794      576         0   352256        0          -900 snapd
+[Sun Nov 29 13:18:20 2026] [    555]     0   555     3880      960      192      768         0    77824        0             0 systemd-logind
+[Sun Nov 29 13:18:20 2026] [    594]   113   594     4728      780      140      640         0    61440        0             0 chronyd
+[Sun Nov 29 13:18:20 2026] [    608]     0   608     1555      544       32      512         0    53248        0             0 agetty
+[Sun Nov 29 13:18:20 2026] [    609]   113   609     2646      469      117      352         0    61440        0             0 chronyd
+[Sun Nov 29 13:18:20 2026] [    704]     0   704     1544      576       32      544         0    49152        0             0 agetty
+[Sun Nov 29 13:18:20 2026] [    717]     0   717    27544     3072     2016     1056         0   126976        0             0 unattended-upgr
+[Sun Nov 29 13:18:20 2026] [    732]     0   732    58872     1293      301      992         0    98304        0             0 polkitd
+[Sun Nov 29 13:18:20 2026] [    827]     0   827     3861     1344      384      960         0    77824        0         -1000 sshd
+[Sun Nov 29 13:18:20 2026] [   1326]     0  1326   513821     2406     2310       96         0   237568        0             0 amazon-ssm-agen
+[Sun Nov 29 13:18:20 2026] [   1406]  1000  1406     4241     1152      384      768         0    73728        0             0 systemd
+[Sun Nov 29 13:18:20 2026] [   1407]  1000  1407    42574     1552     1200      352         0   102400        0             0 (sd-pam)
+[Sun Nov 29 13:18:20 2026] [   3698]     0  3698    74011     1696      704      992         0   159744        0             0 packagekitd
+[Sun Nov 29 13:18:20 2026] [   7544]  1000  7544   309673     1219     1187       32         0   126976        0             0 tiup
+[Sun Nov 29 13:18:20 2026] [   7561]  1000  7561   626096     4200     4200        0         0  2400256        0             0 tiup-playground
+[Sun Nov 29 13:18:20 2026] [   7575]  1000  7575  2962596    29656    29176      480         0   630784        0             0 pd-server
+[Sun Nov 29 13:18:20 2026] [   7586]  1000  7586  6737933  3681408  3680672      736         0 47304704        0             0 tikv-server
+[Sun Nov 29 13:18:20 2026] [   7811]  1000  7811  2761310  1689897  1689417      480         0 17702912        0             0 tidb-server
+[Sun Nov 29 13:18:20 2026] [   7848]  1000  7848   493531    79348    79227      121         0  1052672        0             0 prometheus
+[Sun Nov 29 13:18:20 2026] [   7849]  1000  7849  1131422    10971    10427      544         0   425984        0             0 ng-monitoring-s
+[Sun Nov 29 13:18:20 2026] [   7879]  1000  7879   542745    12853    12277      576         0   503808        0             0 grafana-server
+[Sun Nov 29 13:18:20 2026] [   7961]  1000  7961  7678937  2367997  2367229      768         0 43122688        0             0 TiFlashMain
+[Sun Nov 29 13:18:20 2026] [  29132]  1000 29132     1941      576       64      512         0    57344        0             0 bash
+[Sun Nov 29 13:18:20 2026] [  35057]  1000 35057     4974     2016     1280      736         0    81920        0             0 python
+[Sun Nov 29 13:18:20 2026] [  35058]  1000 35058   177423     7083     6287      796         0   212992        0             0 python
+[Sun Nov 29 13:18:20 2026] [  35117]     0 35117     4265     1344      512      832         0    81920        0             0 sshd
+[Sun Nov 29 13:18:20 2026] [  35119]     0 35119      723      416        0      416         0    49152        0             0 sh
+[Sun Nov 29 13:18:20 2026] [  35120]     0 35120      696      384       32      352         0    49152        0             0 run-parts
+[Sun Nov 29 13:18:20 2026] [  35139]     0 35139      723      416        0      416         0    45056        0             0 release-upgrade
+[Sun Nov 29 13:18:20 2026] [  35146]     0 35146      819      192        0      192         0    45056        0             0 expr
+[Sun Nov 29 13:18:20 2026] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=user.slice,mems_allowed=0,global_oom,task_memcg=/user.slice/user-1000.slice/session-46.scope,task=tikv-server,pid=7586,uid=1000
+[Sun Nov 29 13:18:20 2026] Out of memory: Killed process 7586 (tikv-server) total-vm:26951732kB, anon-rss:14722688kB, file-rss:2944kB, shmem-rss:0kB, UID:1000 pgtables:46196kB oom_score_adj:0

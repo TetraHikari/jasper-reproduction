@@ -1,0 +1,442 @@
+64 (12.3.0-1ubuntu1~22.04.3) ...
+Setting up libmpc3:amd64 (1.2.1-2build1) ...
+Setting up libatomic1:amd64 (12.3.0-1ubuntu1~22.04.3) ...
+Setting up fonts-dejavu-core (2.37-2build1) ...
+Setting up python3-pip (22.0.2+dfsg-1ubuntu0.7) ...
+Setting up libjpeg-turbo8:amd64 (2.1.2-0ubuntu1) ...
+Setting up libdpkg-perl (1.21.1ubuntu2.6) ...
+Setting up libwebp7:amd64 (1.2.2-2ubuntu0.22.04.2) ...
+Setting up libubsan1:amd64 (12.3.0-1ubuntu1~22.04.3) ...
+Setting up libnsl-dev:amd64 (1.3.0-2build2) ...
+Setting up libcrypt-dev:amd64 (1:4.4.27-1) ...
+Setting up mysql-client-8.0 (8.0.46-0ubuntu0.22.04.5) ...
+Setting up libopenjp2-7:amd64 (2.4.0-6ubuntu0.5) ...
+Setting up libjs-jquery (3.6.0+dfsg+~3.5.13-1) ...
+Setting up libisl23:amd64 (0.24-2build1) ...
+Setting up libc-dev-bin (2.35-0ubuntu3.18) ...
+Setting up libalgorithm-diff-xs-perl (0.04-6build3) ...
+Setting up libcc1-0:amd64 (12.3.0-1ubuntu1~22.04.3) ...
+Setting up libonig5:amd64 (6.9.7.1-2build1) ...
+Setting up liblsan0:amd64 (12.3.0-1ubuntu1~22.04.3) ...
+Setting up libitm1:amd64 (12.3.0-1ubuntu1~22.04.3) ...
+Setting up libjs-underscore (1.13.2~dfsg-2) ...
+Setting up libalgorithm-merge-perl (0.08-3) ...
+Setting up libtsan0:amd64 (11.4.0-1ubuntu1~22.04.3) ...
+Setting up libjpeg8:amd64 (8c-2ubuntu10) ...
+Setting up cpp-11 (11.4.0-1ubuntu1~22.04.3) ...
+Setting up mysql-client (8.0.46-0ubuntu0.22.04.5) ...
+Setting up python3.10-venv (3.10.12-1~22.04.18) ...
+Setting up libjq1:amd64 (1.6-2.1ubuntu3.2) ...
+Setting up fontconfig-config (2.13.1-4.2ubuntu5) ...
+Setting up dpkg-dev (1.21.1ubuntu2.6) ...
+Setting up python3-venv (3.10.6-1~22.04.1) ...
+Setting up libjs-sphinxdoc (4.3.2-1) ...
+Setting up libgcc-11-dev:amd64 (11.4.0-1ubuntu1~22.04.3) ...
+Setting up gcc-11 (11.4.0-1ubuntu1~22.04.3) ...
+Setting up cpp (4:11.2.0-1ubuntu1) ...
+Setting up jq (1.6-2.1ubuntu3.2) ...
+Setting up libc6-dev:amd64 (2.35-0ubuntu3.18) ...
+Setting up libtiff5:amd64 (4.3.0-6ubuntu0.14) ...
+Setting up libfontconfig1:amd64 (2.13.1-4.2ubuntu5) ...
+Setting up libcairo2:amd64 (1.16.0-5ubuntu2.1) ...
+Setting up gcc (4:11.2.0-1ubuntu1) ...
+Setting up libpoppler118:amd64 (22.02.0-2ubuntu0.15) ...
+Setting up libexpat1-dev:amd64 (2.4.7-1ubuntu0.10) ...
+Setting up libgd3:amd64 (2.3.0-2ubuntu2.3) ...
+Setting up libstdc++-11-dev:amd64 (11.4.0-1ubuntu1~22.04.3) ...
+Setting up zlib1g-dev:amd64 (1:1.2.11.dfsg-2ubuntu9.2) ...
+Setting up poppler-utils (22.02.0-2ubuntu0.15) ...
+Setting up libc-devtools (2.35-0ubuntu3.18) ...
+Setting up g++-11 (11.4.0-1ubuntu1~22.04.3) ...
+Setting up libpython3.10-dev:amd64 (3.10.12-1~22.04.18) ...
+Setting up python3.10-dev (3.10.12-1~22.04.18) ...
+Setting up g++ (4:11.2.0-1ubuntu1) ...
+update-alternatives: using /usr/bin/g++ to provide /usr/bin/c++ (c++) in auto mode
+Setting up build-essential (12.9ubuntu3) ...
+Setting up libpython3-dev:amd64 (3.10.6-1~22.04.1) ...
+Setting up python3-dev (3.10.6-1~22.04.1) ...
+Processing triggers for man-db (2.10.2-1) ...
+Processing triggers for libc-bin (2.35-0ubuntu3.18) ...
+
+Running kernel seems to be up-to-date.
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+Selecting previously unselected package libltdl7:amd64.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 73591 files and directories currently installed.)
+Preparing to unpack .../0-libltdl7_2.4.6-15build2_amd64.deb ...
+Unpacking libltdl7:amd64 (2.4.6-15build2) ...
+Selecting previously unselected package libodbc2:amd64.
+Preparing to unpack .../1-libodbc2_2.3.9-5ubuntu0.1_amd64.deb ...
+Unpacking libodbc2:amd64 (2.3.9-5ubuntu0.1) ...
+Selecting previously unselected package libodbccr2:amd64.
+Preparing to unpack .../2-libodbccr2_2.3.9-5ubuntu0.1_amd64.deb ...
+Unpacking libodbccr2:amd64 (2.3.9-5ubuntu0.1) ...
+Selecting previously unselected package unixodbc-common.
+Preparing to unpack .../3-unixodbc-common_2.3.9-5ubuntu0.1_all.deb ...
+Unpacking unixodbc-common (2.3.9-5ubuntu0.1) ...
+Selecting previously unselected package libodbcinst2:amd64.
+Preparing to unpack .../4-libodbcinst2_2.3.9-5ubuntu0.1_amd64.deb ...
+Unpacking libodbcinst2:amd64 (2.3.9-5ubuntu0.1) ...
+Selecting previously unselected package unixodbc-dev:amd64.
+Preparing to unpack .../5-unixodbc-dev_2.3.9-5ubuntu0.1_amd64.deb ...
+Unpacking unixodbc-dev:amd64 (2.3.9-5ubuntu0.1) ...
+Setting up unixodbc-common (2.3.9-5ubuntu0.1) ...
+Setting up libltdl7:amd64 (2.4.6-15build2) ...
+Setting up libodbc2:amd64 (2.3.9-5ubuntu0.1) ...
+Setting up libodbccr2:amd64 (2.3.9-5ubuntu0.1) ...
+Setting up libodbcinst2:amd64 (2.3.9-5ubuntu0.1) ...
+Setting up unixodbc-dev:amd64 (2.3.9-5ubuntu0.1) ...
+Processing triggers for man-db (2.10.2-1) ...
+Processing triggers for libc-bin (2.35-0ubuntu3.18) ...
+
+Running kernel seems to be up-to-date.
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100 4710k  100 4710k    0     0  48.9M      0 --:--:-- --:--:-- --:--:-- 49.4M
+Successfully set mirror to https://tiup-mirrors.pingcap.com
+Detected shell: bash
+Shell profile:  /home/ubuntu/.bashrc
+/home/ubuntu/.bashrc has been modified to add tiup to PATH
+open a new terminal or source /home/ubuntu/.bashrc to use it
+Installed path: /home/ubuntu/.tiup/bin/tiup
+===============================================
+Have a try:     tiup playground
+===============================================
+cluster up
+Release Version: v8.1.0\nEdition: Community\nGit Commit Hash: 945d07c5d5c7a1ae212f6013adfb187f2de24b23\nGit Branch: HEAD\nUTC Build Time: 2024-05-21 03:51:57\nGoVersion: go1.21.10\nRace Enabled: false\nCheck Table Before Drop: false\nStore: tikv
+TYPE	INSTANCE	VERSION
+tidb	127.0.0.1:4000	8.1.0
+pd	127.0.0.1:2379	8.1.0
+tikv	127.0.0.1:20160	8.1.0
+tiflash	127.0.0.1:3930	8.1.0
+TiFlash replica AVAILABLE
+{"status":"success","data":{"resultType":"vector","result":[{"metric":{"__name__":"tiflash_syncing_data_freshness_count","instance":"127.0.0.1:8234","job":"tiflash","type":"data_freshness"},"value":[1796029798.770,"0"]}]}}
+
+A new version of bench is available:  -> v1.12.0
+
+    To update this component:   tiup update bench
+    To update all components:   tiup update --all
+
+The component `bench` version  is not installed; downloading from repository.
+download https://tiup-mirrors.pingcap.com/bench-v1.12.0-linux-amd64.tar.gz 8.75 MiB / 33.39 MiBdownload https://tiup-mirrors.pingcap.com/bench-v1.12.0-linux-amd64.tar.gz 33.39 MiB / 33.39 MiBStarting component bench: /home/ubuntu/.tiup/components/bench/v1.12.0/tiup-bench tpcc prepare -H 127.0.0.1 -P 4000 -D ch --warehouses 4 -T 4
+creating table warehouse
+creating table district
+creating table customer
+creating table history
+creating table new_order
+creating table orders
+creating table order_line
+creating table stock
+creating table item
+load to item
+load to warehouse in warehouse 4
+load to warehouse in warehouse 2
+load to warehouse in warehouse 3
+load to stock in warehouse 4
+load to stock in warehouse 3
+load to stock in warehouse 2
+load to warehouse in warehouse 1
+load to stock in warehouse 1
+load to district in warehouse 4
+load to customer in warehouse 1 district 4
+load to district in warehouse 3
+load to district in warehouse 2
+load to customer in warehouse 1 district 3
+load to customer in warehouse 1 district 2
+load to history in warehouse 1 district 4
+load to history in warehouse 1 district 2
+load to history in warehouse 1 district 3
+load to orders in warehouse 1 district 4
+load to orders in warehouse 1 district 2
+load to orders in warehouse 1 district 3
+load to new_order in warehouse 1 district 4
+load to order_line in warehouse 1 district 4
+load to new_order in warehouse 1 district 2
+load to new_order in warehouse 1 district 3
+load to order_line in warehouse 1 district 2
+load to order_line in warehouse 1 district 3
+load to customer in warehouse 1 district 8
+load to customer in warehouse 1 district 6
+load to customer in warehouse 1 district 7
+load to history in warehouse 1 district 8
+load to history in warehouse 1 district 6
+load to history in warehouse 1 district 7
+load to orders in warehouse 1 district 8
+load to orders in warehouse 1 district 6
+load to orders in warehouse 1 district 7
+load to new_order in warehouse 1 district 8
+load to order_line in warehouse 1 district 8
+load to new_order in warehouse 1 district 6
+load to order_line in warehouse 1 district 6
+load to new_order in warehouse 1 district 7
+load to order_line in warehouse 1 district 7
+load to customer in warehouse 2 district 2
+load to customer in warehouse 1 district 10
+load to customer in warehouse 2 district 1
+load to district in warehouse 1
+load to customer in warehouse 1 district 1
+load to history in warehouse 2 district 2
+load to history in warehouse 1 district 10
+load to history in warehouse 2 district 1
+load to history in warehouse 1 district 1
+load to orders in warehouse 2 district 2
+load to orders in warehouse 1 district 10
+load to orders in warehouse 2 district 1
+load to orders in warehouse 1 district 1
+load to new_order in warehouse 2 district 2
+load to order_line in warehouse 2 district 2
+load to new_order in warehouse 2 district 1
+load to new_order in warehouse 1 district 10
+load to order_line in warehouse 2 district 1
+load to new_order in warehouse 1 district 1
+load to order_line in warehouse 1 district 10
+load to order_line in warehouse 1 district 1
+load to customer in warehouse 2 district 6
+load to customer in warehouse 2 district 5
+load to customer in warehouse 1 district 5
+load to customer in warehouse 2 district 4
+load to history in warehouse 2 district 6
+load to history in warehouse 2 district 5
+load to history in warehouse 1 district 5
+load to orders in warehouse 2 district 6
+load to history in warehouse 2 district 4
+load to orders in warehouse 2 district 5
+load to new_order in warehouse 2 district 6
+load to order_line in warehouse 2 district 6
+load to orders in warehouse 1 district 5
+load to orders in warehouse 2 district 4
+load to new_order in warehouse 2 district 5
+load to order_line in warehouse 2 district 5
+load to new_order in warehouse 1 district 5
+load to order_line in warehouse 1 district 5
+load to new_order in warehouse 2 district 4
+load to order_line in warehouse 2 district 4
+load to customer in warehouse 2 district 10
+load to customer in warehouse 1 district 9
+load to customer in warehouse 2 district 9
+load to customer in warehouse 2 district 8
+load to history in warehouse 2 district 10
+load to orders in warehouse 2 district 10
+load to history in warehouse 1 district 9
+load to history in warehouse 2 district 9
+load to history in warehouse 2 district 8
+load to new_order in warehouse 2 district 10
+load to order_line in warehouse 2 district 10
+load to orders in warehouse 1 district 9
+load to orders in warehouse 2 district 9
+load to orders in warehouse 2 district 8
+load to new_order in warehouse 1 district 9
+load to order_line in warehouse 1 district 9
+load to new_order in warehouse 2 district 9
+load to order_line in warehouse 2 district 9
+load to new_order in warehouse 2 district 8
+load to order_line in warehouse 2 district 8
+load to customer in warehouse 3 district 4
+load to customer in warehouse 2 district 3
+load to customer in warehouse 3 district 3
+load to customer in warehouse 3 district 2
+load to history in warehouse 3 district 4
+load to history in warehouse 2 district 3
+load to orders in warehouse 3 district 4
+load to history in warehouse 3 district 3
+load to new_order in warehouse 3 district 4
+load to history in warehouse 3 district 2
+load to order_line in warehouse 3 district 4
+load to orders in warehouse 2 district 3
+load to orders in warehouse 3 district 3
+load to new_order in warehouse 2 district 3
+load to orders in warehouse 3 district 2
+load to new_order in warehouse 3 district 3
+load to order_line in warehouse 2 district 3
+load to order_line in warehouse 3 district 3
+load to new_order in warehouse 3 district 2
+load to order_line in warehouse 3 district 2
+load to customer in warehouse 3 district 8
+load to customer in warehouse 2 district 7
+load to customer in warehouse 3 district 7
+load to customer in warehouse 3 district 6
+load to history in warehouse 3 district 8
+load to history in warehouse 2 district 7
+load to orders in warehouse 3 district 8
+load to history in warehouse 3 district 7
+load to history in warehouse 3 district 6
+load to orders in warehouse 2 district 7
+load to new_order in warehouse 3 district 8
+load to orders in warehouse 3 district 7
+load to order_line in warehouse 3 district 8
+load to orders in warehouse 3 district 6
+load to new_order in warehouse 2 district 7
+load to order_line in warehouse 2 district 7
+load to new_order in warehouse 3 district 7
+load to order_line in warehouse 3 district 7
+load to new_order in warehouse 3 district 6
+load to order_line in warehouse 3 district 6
+load to customer in warehouse 4 district 2
+load to customer in warehouse 3 district 1
+load to customer in warehouse 4 district 1
+load to customer in warehouse 3 district 10
+load to history in warehouse 4 district 2
+load to history in warehouse 3 district 1
+load to history in warehouse 4 district 1
+load to orders in warehouse 4 district 2
+load to orders in warehouse 3 district 1
+load to history in warehouse 3 district 10
+load to new_order in warehouse 4 district 2
+load to order_line in warehouse 4 district 2
+load to orders in warehouse 4 district 1
+load to new_order in warehouse 3 district 1
+load to order_line in warehouse 3 district 1
+load to orders in warehouse 3 district 10
+load to new_order in warehouse 4 district 1
+load to order_line in warehouse 4 district 1
+load to new_order in warehouse 3 district 10
+load to order_line in warehouse 3 district 10
+load to customer in warehouse 4 district 6
+load to customer in warehouse 3 district 5
+load to customer in warehouse 4 district 5
+load to customer in warehouse 4 district 4
+load to history in warehouse 4 district 6
+load to history in warehouse 3 district 5
+load to history in warehouse 4 district 5
+load to orders in warehouse 4 district 6
+load to orders in warehouse 3 district 5
+load to history in warehouse 4 district 4
+load to orders in warehouse 4 district 5
+load to new_order in warehouse 4 district 6
+load to order_line in warehouse 4 district 6
+load to new_order in warehouse 3 district 5
+load to new_order in warehouse 4 district 5
+load to order_line in warehouse 3 district 5
+load to orders in warehouse 4 district 4
+load to order_line in warehouse 4 district 5
+load to new_order in warehouse 4 district 4
+load to order_line in warehouse 4 district 4
+load to customer in warehouse 4 district 10
+load to customer in warehouse 3 district 9
+load to customer in warehouse 4 district 9
+load to customer in warehouse 4 district 8
+load to history in warehouse 4 district 10
+load to history in warehouse 3 district 9
+load to history in warehouse 4 district 9
+load to orders in warehouse 4 district 10
+load to orders in warehouse 3 district 9
+load to history in warehouse 4 district 8
+load to orders in warehouse 4 district 9
+load to new_order in warehouse 4 district 10
+load to order_line in warehouse 4 district 10
+load to new_order in warehouse 3 district 9
+load to new_order in warehouse 4 district 9
+load to order_line in warehouse 3 district 9
+load to order_line in warehouse 4 district 9
+load to orders in warehouse 4 district 8
+load to new_order in warehouse 4 district 8
+load to order_line in warehouse 4 district 8
+load to customer in warehouse 4 district 3
+load to history in warehouse 4 district 3
+load to orders in warehouse 4 district 3
+load to new_order in warehouse 4 district 3
+load to order_line in warehouse 4 district 3
+load to customer in warehouse 4 district 7
+load to history in warehouse 4 district 7
+load to orders in warehouse 4 district 7
+load to new_order in warehouse 4 district 7
+load to order_line in warehouse 4 district 7
+begin to check warehouse 4 at condition 3.3.2.2
+begin to check warehouse 2 at condition 3.3.2.12
+begin to check warehouse 3 at condition 3.3.2.2
+begin to check warehouse 1 at condition 3.3.2.2
+begin to check warehouse 4 at condition 3.3.2.4
+begin to check warehouse 3 at condition 3.3.2.5
+begin to check warehouse 1 at condition 3.3.2.6
+begin to check warehouse 3 at condition 3.3.2.8
+begin to check warehouse 3 at condition 3.3.2.10
+begin to check warehouse 4 at condition 3.3.2.5
+begin to check warehouse 4 at condition 3.3.2.8
+begin to check warehouse 4 at condition 3.3.2.9
+begin to check warehouse 1 at condition 3.3.2.7
+begin to check warehouse 2 at condition 3.3.2.5
+begin to check warehouse 4 at condition 3.3.2.10
+begin to check warehouse 2 at condition 3.3.2.6
+begin to check warehouse 3 at condition 3.3.2.11
+begin to check warehouse 3 at condition 3.3.2.12
+begin to check warehouse 2 at condition 3.3.2.7
+begin to check warehouse 1 at condition 3.3.2.11
+begin to check warehouse 1 at condition 3.3.2.1
+begin to check warehouse 1 at condition 3.3.2.3
+begin to check warehouse 3 at condition 3.3.2.1
+begin to check warehouse 3 at condition 3.3.2.3
+begin to check warehouse 1 at condition 3.3.2.4
+begin to check warehouse 3 at condition 3.3.2.4
+begin to check warehouse 4 at condition 3.3.2.11
+begin to check warehouse 4 at condition 3.3.2.1
+begin to check warehouse 4 at condition 3.3.2.3
+begin to check warehouse 4 at condition 3.3.2.6
+begin to check warehouse 1 at condition 3.3.2.5
+begin to check warehouse 3 at condition 3.3.2.6
+begin to check warehouse 1 at condition 3.3.2.8
+begin to check warehouse 1 at condition 3.3.2.9
+begin to check warehouse 2 at condition 3.3.2.4
+begin to check warehouse 1 at condition 3.3.2.10
+begin to check warehouse 4 at condition 3.3.2.7
+begin to check warehouse 2 at condition 3.3.2.8
+begin to check warehouse 2 at condition 3.3.2.9
+begin to check warehouse 3 at condition 3.3.2.7
+begin to check warehouse 2 at condition 3.3.2.10
+begin to check warehouse 1 at condition 3.3.2.12
+begin to check warehouse 3 at condition 3.3.2.9
+begin to check warehouse 4 at condition 3.3.2.12
+begin to check warehouse 2 at condition 3.3.2.11
+begin to check warehouse 2 at condition 3.3.2.1
+begin to check warehouse 2 at condition 3.3.2.2
+begin to check warehouse 2 at condition 3.3.2.3
+Finished
+Starting component bench: /home/ubuntu/.tiup/components/bench/v1.12.0/tiup-bench ch prepare -H 127.0.0.1 -P 4000 -D ch --warehouses 4 -T 4
+creating nation
+creating region
+creating supplier
+generating nation table
+generate nation table done
+generating region table
+generate region table done
+generating suppliers table
+generate suppliers table done
+creating view revenue1
+CH data loaded and TiFlash replicas available
+Query 22 cnt:1, latency (avg):0.026748s
+0.029399633407592773
+0.07301115989685059
+0.05484199523925781
+0.005539655685424805
+0.13374948501586914
+0.008260250091552734
+0.016939878463745117
+0.03942370414733887
+0.3383979797363281
+0.09133601188659668
+0.036316633224487305
+0.0065326690673828125
+0.02908921241760254
+0.00583648681640625
+0.052880048751831055
+0.15427708625793457
+0.0852060317993164
+0.13482952117919922
+0.03700089454650879
+0.047410011291503906
+0.0990605354309082
+0.026747703552246094
+EXIT=0

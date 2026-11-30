@@ -1,0 +1,144 @@
+{
+  "completion_time_s": 366.1082489490509,
+  "tp_phase_s": 3.795931339263916,
+  "tp_committed": 40,
+  "tp_failed": 0,
+  "tp_throughput_tps": 10.53759839811975,
+  "tp_latency_avg_s": 0.3665521264076233,
+  "tp_latency_p95_s": 0.945667028427124,
+  "ap_done": 7,
+  "ap_failed": 33,
+  "ap_latency_avg_s": 4.083349704742432,
+  "ap_latency_p95_s": 7.440454959869385,
+  "ap_exec_only_avg_s": 3.5631373950413296,
+  "ap_throughput_qps": 0.019120028079384108,
+  "ap_during_tp_n": 7,
+  "ap_during_tp_latency_avg_s": 4.083349704742432,
+  "per_txn": {
+    "delivery": {
+      "n": 2,
+      "avg_s": 0.5645899772644043,
+      "p95_s": 0.5788068771362305
+    },
+    "new_order": {
+      "n": 18,
+      "avg_s": 0.1367944876352946,
+      "p95_s": 0.19315433502197266
+    },
+    "payment": {
+      "n": 20,
+      "avg_s": 0.553530216217041,
+      "p95_s": 1.0235893726348877
+    }
+  },
+  "per_query": {
+    "Q2": {
+      "n": 1,
+      "avg_s": 2.6742568016052246,
+      "p95_s": 2.6742568016052246,
+      "rows": 1740
+    },
+    "Q4": {
+      "n": 1,
+      "avg_s": 4.746937990188599,
+      "p95_s": 4.746937990188599,
+      "rows": 11
+    },
+    "Q7": {
+      "n": 1,
+      "avg_s": 4.3684022426605225,
+      "p95_s": 4.3684022426605225,
+      "rows": 0
+    },
+    "Q14": {
+      "n": 1,
+      "avg_s": 1.614623785018921,
+      "p95_s": 1.614623785018921,
+      "rows": 1
+    },
+    "Q16": {
+      "n": 1,
+      "avg_s": 7.440454959869385,
+      "p95_s": 7.440454959869385,
+      "rows": 99974
+    },
+    "Q17": {
+      "n": 1,
+      "avg_s": 7.072814226150513,
+      "p95_s": 7.072814226150513,
+      "rows": 1
+    },
+    "Q22": {
+      "n": 1,
+      "avg_s": 0.6659579277038574,
+      "p95_s": 0.6659579277038574,
+      "rows": 0
+    }
+  },
+  "errors": {
+    "DatabaseError:Q3": 1,
+    "DatabaseError:Q18": 2,
+    "DatabaseError:Q13": 1,
+    "DatabaseError:Q20": 1,
+    "DatabaseError:Q12": 2,
+    "DatabaseError:Q14": 1,
+    "InterfaceError:Q8": 2,
+    "InterfaceError:Q13": 2,
+    "InterfaceError:Q3": 1,
+    "InterfaceError:Q6": 2,
+    "InterfaceError:Q5": 3,
+    "InterfaceError:Q15": 4,
+    "InterfaceError:Q14": 2,
+    "InterfaceError:Q9": 1,
+    "InterfaceError:Q12": 1,
+    "InterfaceError:Q16": 1,
+    "InterfaceError:Q18": 2,
+    "InterfaceError:Q21": 2,
+    "InterfaceError:Q19": 1,
+    "InterfaceError:Q1": 1
+  },
+  "freshness_probe": {
+    "n": 3,
+    "avg_s": 0.3914787769317627,
+    "p95_s": 0.7357783317565918,
+    "max_s": 0.7357783317565918
+  },
+  "prometheus": {
+    "tiflash_syncing_data_freshness_s": {
+      "mean": NaN,
+      "count": NaN,
+      "p50": NaN,
+      "p95": NaN,
+      "p99": NaN
+    },
+    "tiflash_raft_wait_index_duration_s": {
+      "mean": NaN,
+      "count": NaN,
+      "p50": NaN,
+      "p95": NaN,
+      "p99": NaN
+    },
+    "tiflash_raft_read_index_duration_s": {
+      "mean": NaN,
+      "count": NaN,
+      "p50": NaN,
+      "p95": NaN,
+      "p99": NaN
+    },
+    "upstream_sync_latency_wallclock_s": 366.1082692146301
+  },
+  "system": "sync_on",
+  "db": "ch50",
+  "oltp_module": "test_tidb",
+  "olap_sql": "/home/ubuntu/Jasper/dev/workload/workloadd.sql",
+  "tp_clients": 4,
+  "ap_clients": 4,
+  "tp_ops": 10,
+  "ap_ops": 10,
+  "seed": 0,
+  "tag": "warmup_sync_on",
+  "max_w_id": 50,
+  "tp_db": "ch50",
+  "t_start_unix": 1795958295.726849,
+  "t_end_unix": 1795958661.8351183
+}

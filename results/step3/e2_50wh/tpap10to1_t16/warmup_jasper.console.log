@@ -1,0 +1,51 @@
+{
+ "completion_time_s": 125.18256115913391,
+ "tp_phase_s": 83.61591672897339,
+ "tp_committed": 1599,
+ "tp_failed": 1,
+ "tp_throughput_tps": 19.123153372615448,
+ "tp_latency_avg_s": 0.3998842689676386,
+ "tp_latency_p95_s": 1.1069929599761963,
+ "ap_done": 160,
+ "ap_failed": 0,
+ "ap_latency_avg_s": 5.142363606393337,
+ "ap_latency_p95_s": 19.728687047958374,
+ "ap_exec_only_avg_s": 4.5724352732300755,
+ "ap_throughput_qps": 1.278133300025757,
+ "ap_during_tp_n": 106,
+ "ap_during_tp_latency_avg_s": 6.867078916081843,
+ "errors": {
+  "IntegrityError:new_order": 1
+ },
+ "freshness_probe": {
+  "n": 97,
+  "avg_s": 0.279714549939657,
+  "p95_s": 0.9771485328674316,
+  "max_s": 1.8126084804534912
+ },
+ "system": "jasper",
+ "db": "ch50_test",
+ "oltp_module": "test_advisor",
+ "olap_sql": "/home/ubuntu/Jasper-repro/sql/workloadd_rewrite_0325_casefixed.sql",
+ "tp_clients": 8,
+ "ap_clients": 8,
+ "tp_ops": 200,
+ "ap_ops": 20,
+ "seed": 0,
+ "tag": "warmup_jasper",
+ "max_w_id": 50,
+ "tp_db": "ch50_test",
+ "t_start_unix": 1795970015.716353,
+ "t_end_unix": 1795970140.8992565,
+ "driver": "mp",
+ "rss_peak_mb": {
+  "pd": 190.0,
+  "tikv": 9689.0,
+  "tidb": 5939.0,
+  "prometheus": 385.8,
+  "tiflash": 15078.4,
+  "clients_total": 1376.2,
+  "client_max": 307.7,
+  "host_used": 29052.0
+ }
+}

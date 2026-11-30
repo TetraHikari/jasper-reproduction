@@ -1,0 +1,8 @@
+skip meta_seed1
+skip meta_seed2
+skip meta_seed3
+skip meta_seed1_repeat
+12:57:05 metacard_seed1 WALL_S 212.1 CPU_S 163.0 LOAD1 15.5
+12:59:52 metacard_seed2 WALL_S 165.3 CPU_S 150.6 LOAD1 13.0
+13:04:06 metacard_seed3 WALL_S 252.8 CPU_S 203.1 LOAD1 13.0
+SEARCH_DONE

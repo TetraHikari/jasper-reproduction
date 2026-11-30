@@ -1,0 +1,889 @@
+{
+ "meta_seed1": {
+  "reward": -1011.4293766384781,
+  "depth": 14,
+  "wall_s": 270.43000078201294,
+  "cpu_s": 176.643810472,
+  "load1": 15.28466796875,
+  "layout_md5": "96e38f03",
+  "tables": {
+   "customer": {
+    "split": true,
+    "row_only_cols": [
+     "c_middle"
+    ],
+    "pk": [],
+    "rpk": []
+   },
+   "district": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": [
+     "d_next_o_id"
+    ]
+   },
+   "history": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": [
+     "h_date",
+     "h_c_id"
+    ]
+   },
+   "item": {
+    "split": true,
+    "row_only_cols": [
+     "i_name"
+    ],
+    "pk": [],
+    "rpk": [
+     "i_im_id"
+    ]
+   },
+   "nation": {
+    "split": true,
+    "row_only_cols": [
+     "n_nationkey"
+    ],
+    "pk": [],
+    "rpk": []
+   },
+   "new_order": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": []
+   },
+   "order_line": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": [
+     "ol_delivery_d"
+    ]
+   },
+   "orders": {
+    "split": true,
+    "row_only_cols": [
+     "o_d_id"
+    ],
+    "pk": [],
+    "rpk": [
+     "o_ol_cnt"
+    ]
+   },
+   "region": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": []
+   },
+   "stock": {
+    "split": true,
+    "row_only_cols": [
+     "s_dist_01"
+    ],
+    "pk": [],
+    "rpk": []
+   },
+   "supplier": {
+    "split": true,
+    "row_only_cols": [
+     "s_nationkey"
+    ],
+    "pk": [],
+    "rpk": [
+     "s_suppkey"
+    ]
+   },
+   "warehouse": {
+    "split": true,
+    "row_only_cols": [
+     "w_id"
+    ],
+    "pk": [
+     "w_id"
+    ],
+    "rpk": []
+   }
+  }
+ },
+ "meta_seed1_repeat": {
+  "reward": -1011.4293766384781,
+  "depth": 14,
+  "wall_s": 182.71516942977905,
+  "cpu_s": 166.800930153,
+  "load1": 10.50537109375,
+  "layout_md5": "96e38f03",
+  "tables": {
+   "customer": {
+    "split": true,
+    "row_only_cols": [
+     "c_middle"
+    ],
+    "pk": [],
+    "rpk": []
+   },
+   "district": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": [
+     "d_next_o_id"
+    ]
+   },
+   "history": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": [
+     "h_date",
+     "h_c_id"
+    ]
+   },
+   "item": {
+    "split": true,
+    "row_only_cols": [
+     "i_name"
+    ],
+    "pk": [],
+    "rpk": [
+     "i_im_id"
+    ]
+   },
+   "nation": {
+    "split": true,
+    "row_only_cols": [
+     "n_nationkey"
+    ],
+    "pk": [],
+    "rpk": []
+   },
+   "new_order": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": []
+   },
+   "order_line": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": [
+     "ol_delivery_d"
+    ]
+   },
+   "orders": {
+    "split": true,
+    "row_only_cols": [
+     "o_d_id"
+    ],
+    "pk": [],
+    "rpk": [
+     "o_ol_cnt"
+    ]
+   },
+   "region": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": []
+   },
+   "stock": {
+    "split": true,
+    "row_only_cols": [
+     "s_dist_01"
+    ],
+    "pk": [],
+    "rpk": []
+   },
+   "supplier": {
+    "split": true,
+    "row_only_cols": [
+     "s_nationkey"
+    ],
+    "pk": [],
+    "rpk": [
+     "s_suppkey"
+    ]
+   },
+   "warehouse": {
+    "split": true,
+    "row_only_cols": [
+     "w_id"
+    ],
+    "pk": [
+     "w_id"
+    ],
+    "rpk": []
+   }
+  }
+ },
+ "meta_seed2": {
+  "reward": -774.5937410465519,
+  "depth": 15,
+  "wall_s": 220.98634481430054,
+  "cpu_s": 190.412073464,
+  "load1": 13.52490234375,
+  "layout_md5": "128be4b2",
+  "tables": {
+   "customer": {
+    "split": true,
+    "row_only_cols": [
+     "c_state",
+     "c_balance",
+     "c_ytd_payment"
+    ],
+    "pk": [],
+    "rpk": [
+     "c_payment_cnt",
+     "c_d_id"
+    ]
+   },
+   "district": {
+    "split": true,
+    "row_only_cols": [
+     "d_name",
+     "d_street_2",
+     "d_next_o_id"
+    ],
+    "pk": [
+     "d_next_o_id"
+    ],
+    "rpk": []
+   },
+   "history": {
+    "split": true,
+    "row_only_cols": [
+     "h_date",
+     "h_amount"
+    ],
+    "pk": [],
+    "rpk": []
+   },
+   "item": {
+    "split": true,
+    "row_only_cols": [
+     "i_im_id",
+     "i_data"
+    ],
+    "pk": [],
+    "rpk": []
+   },
+   "nation": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": []
+   },
+   "new_order": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": []
+   },
+   "order_line": {
+    "split": true,
+    "row_only_cols": [
+     "ol_o_id"
+    ],
+    "pk": [],
+    "rpk": [
+     "ol_delivery_d"
+    ]
+   },
+   "orders": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": []
+   },
+   "region": {
+    "split": true,
+    "row_only_cols": [
+     "r_regionkey"
+    ],
+    "pk": [
+     "r_regionkey"
+    ],
+    "rpk": []
+   },
+   "stock": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": []
+   },
+   "supplier": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": []
+   },
+   "warehouse": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": []
+   }
+  }
+ },
+ "meta_seed3": {
+  "reward": -287.92623134272844,
+  "depth": 12,
+  "wall_s": 189.25843954086304,
+  "cpu_s": 173.09285985999998,
+  "load1": 13.525390625,
+  "layout_md5": "654b7242",
+  "tables": {
+   "customer": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": [
+     "c_w_id"
+    ]
+   },
+   "district": {
+    "split": true,
+    "row_only_cols": [
+     "d_name",
+     "d_city",
+     "d_zip"
+    ],
+    "pk": [],
+    "rpk": []
+   },
+   "history": {
+    "split": true,
+    "row_only_cols": [
+     "h_d_id"
+    ],
+    "pk": [
+     "h_d_id"
+    ],
+    "rpk": []
+   },
+   "item": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": [
+     "i_im_id"
+    ]
+   },
+   "nation": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": []
+   },
+   "new_order": {
+    "split": true,
+    "row_only_cols": [
+     "no_d_id"
+    ],
+    "pk": [
+     "no_d_id"
+    ],
+    "rpk": []
+   },
+   "order_line": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": [
+     "ol_delivery_d"
+    ]
+   },
+   "orders": {
+    "split": true,
+    "row_only_cols": [
+     "o_ol_cnt"
+    ],
+    "pk": [],
+    "rpk": []
+   },
+   "region": {
+    "split": true,
+    "row_only_cols": [
+     "r_regionkey"
+    ],
+    "pk": [],
+    "rpk": []
+   },
+   "stock": {
+    "split": true,
+    "row_only_cols": [
+     "s_dist_06"
+    ],
+    "pk": [],
+    "rpk": []
+   },
+   "supplier": {
+    "split": true,
+    "row_only_cols": [
+     "s_comment"
+    ],
+    "pk": [],
+    "rpk": []
+   },
+   "warehouse": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": []
+   }
+  }
+ },
+ "metacard_seed1": {
+  "reward": -6151.127673939506,
+  "depth": 14,
+  "wall_s": 212.11643075942993,
+  "cpu_s": 162.98588211999999,
+  "load1": 15.5390625,
+  "layout_md5": "47393d55",
+  "tables": {
+   "customer": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": [
+     "c_payment_cnt",
+     "c_w_id"
+    ]
+   },
+   "district": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": []
+   },
+   "history": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": []
+   },
+   "item": {
+    "split": true,
+    "row_only_cols": [
+     "i_id",
+     "i_im_id"
+    ],
+    "pk": [],
+    "rpk": []
+   },
+   "nation": {
+    "split": true,
+    "row_only_cols": [
+     "n_nationkey"
+    ],
+    "pk": [],
+    "rpk": []
+   },
+   "new_order": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": []
+   },
+   "order_line": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": [
+     "ol_delivery_d"
+    ]
+   },
+   "orders": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": []
+   },
+   "region": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": []
+   },
+   "stock": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": [
+     "s_order_cnt",
+     "s_w_id"
+    ]
+   },
+   "supplier": {
+    "split": true,
+    "row_only_cols": [
+     "s_address",
+     "s_nationkey"
+    ],
+    "pk": [],
+    "rpk": []
+   },
+   "warehouse": {
+    "split": true,
+    "row_only_cols": [
+     "w_id",
+     "w_street_1",
+     "w_state",
+     "w_zip"
+    ],
+    "pk": [],
+    "rpk": []
+   }
+  }
+ },
+ "metacard_seed2": {
+  "reward": -6636.957204897554,
+  "depth": 14,
+  "wall_s": 165.28690147399902,
+  "cpu_s": 150.644723237,
+  "load1": 13.01806640625,
+  "layout_md5": "e2ac7167",
+  "tables": {
+   "customer": {
+    "split": true,
+    "row_only_cols": [
+     "c_ytd_payment"
+    ],
+    "pk": [],
+    "rpk": [
+     "c_id"
+    ]
+   },
+   "district": {
+    "split": true,
+    "row_only_cols": [
+     "d_next_o_id"
+    ],
+    "pk": [
+     "d_next_o_id"
+    ],
+    "rpk": []
+   },
+   "history": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": [
+     "h_c_d_id",
+     "h_c_id"
+    ]
+   },
+   "item": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": []
+   },
+   "nation": {
+    "split": true,
+    "row_only_cols": [
+     "n_name"
+    ],
+    "pk": [],
+    "rpk": []
+   },
+   "new_order": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": []
+   },
+   "order_line": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": [
+     "ol_d_id",
+     "ol_delivery_d"
+    ]
+   },
+   "orders": {
+    "split": true,
+    "row_only_cols": [
+     "o_all_local"
+    ],
+    "pk": [
+     "o_all_local"
+    ],
+    "rpk": [
+     "o_d_id"
+    ]
+   },
+   "region": {
+    "split": true,
+    "row_only_cols": [
+     "r_regionkey"
+    ],
+    "pk": [
+     "r_regionkey"
+    ],
+    "rpk": []
+   },
+   "stock": {
+    "split": true,
+    "row_only_cols": [
+     "s_dist_09"
+    ],
+    "pk": [],
+    "rpk": [
+     "s_i_id"
+    ]
+   },
+   "supplier": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": []
+   },
+   "warehouse": {
+    "split": true,
+    "row_only_cols": [
+     "w_street_2"
+    ],
+    "pk": [],
+    "rpk": []
+   }
+  }
+ },
+ "metacard_seed3": {
+  "reward": -6245.9247525364335,
+  "depth": 16,
+  "wall_s": 252.75737953186035,
+  "cpu_s": 203.143260731,
+  "load1": 12.955078125,
+  "layout_md5": "dcf26694",
+  "tables": {
+   "customer": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": [
+     "c_d_id"
+    ]
+   },
+   "district": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": []
+   },
+   "history": {
+    "split": true,
+    "row_only_cols": [
+     "h_c_id",
+     "h_data"
+    ],
+    "pk": [
+     "h_c_id"
+    ],
+    "rpk": [
+     "h_d_id"
+    ]
+   },
+   "item": {
+    "split": true,
+    "row_only_cols": [
+     "i_id",
+     "i_im_id",
+     "i_name",
+     "i_price"
+    ],
+    "pk": [
+     "i_im_id",
+     "i_id"
+    ],
+    "rpk": []
+   },
+   "nation": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": []
+   },
+   "new_order": {
+    "split": true,
+    "row_only_cols": [
+     "no_d_id"
+    ],
+    "pk": [
+     "no_d_id"
+    ],
+    "rpk": []
+   },
+   "order_line": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": [
+     "ol_delivery_d"
+    ]
+   },
+   "orders": {
+    "split": true,
+    "row_only_cols": [
+     "o_w_id"
+    ],
+    "pk": [],
+    "rpk": []
+   },
+   "region": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": []
+   },
+   "stock": {
+    "split": true,
+    "row_only_cols": [
+     "s_remote_cnt"
+    ],
+    "pk": [],
+    "rpk": [
+     "s_i_id",
+     "s_w_id"
+    ]
+   },
+   "supplier": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": []
+   },
+   "warehouse": {
+    "split": true,
+    "row_only_cols": [
+     "w_street_2"
+    ],
+    "pk": [],
+    "rpk": []
+   }
+  }
+ },
+ "upstream4wh_seed1": {
+  "reward": 2166.8402145265827,
+  "depth": 18,
+  "wall_s": 179.14098191261292,
+  "cpu_s": null,
+  "load1": null,
+  "layout_md5": "82ceae2a",
+  "tables": {
+   "customer": {
+    "split": true,
+    "row_only_cols": [
+     "c_city",
+     "c_delivery_cnt"
+    ],
+    "pk": [],
+    "rpk": []
+   },
+   "district": {
+    "split": true,
+    "row_only_cols": [
+     "d_state"
+    ],
+    "pk": [],
+    "rpk": []
+   },
+   "history": {
+    "split": true,
+    "row_only_cols": [
+     "h_d_id",
+     "h_w_id"
+    ],
+    "pk": [],
+    "rpk": []
+   },
+   "item": {
+    "split": true,
+    "row_only_cols": [
+     "i_name",
+     "i_price"
+    ],
+    "pk": [],
+    "rpk": [
+     "i_im_id"
+    ]
+   },
+   "nation": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": []
+   },
+   "new_order": {
+    "split": true,
+    "row_only_cols": [
+     "no_o_id"
+    ],
+    "pk": [],
+    "rpk": []
+   },
+   "order_line": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": [
+     "ol_o_id",
+     "ol_delivery_d"
+    ]
+   },
+   "orders": {
+    "split": true,
+    "row_only_cols": [
+     "o_ol_cnt"
+    ],
+    "pk": [
+     "o_ol_cnt"
+    ],
+    "rpk": [
+     "o_entry_d"
+    ]
+   },
+   "region": {
+    "split": false,
+    "row_only_cols": [],
+    "pk": [],
+    "rpk": []
+   },
+   "stock": {
+    "split": true,
+    "row_only_cols": [
+     "s_remote_cnt"
+    ],
+    "pk": [
+     "s_remote_cnt"
+    ],
+    "rpk": []
+   },
+   "supplier": {
+    "split": true,
+    "row_only_cols": [
+     "s_name",
+     "s_comment"
+    ],
+    "pk": [],
+    "rpk": []
+   },
+   "warehouse": {
+    "split": true,
+    "row_only_cols": [
+     "w_ytd"
+    ],
+    "pk": [],
+    "rpk": [
+     "w_id"
+    ]
+   }
+  }
+ }
+}

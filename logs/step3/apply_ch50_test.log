@@ -1,0 +1,32 @@
+created ch50_test.customer_part1 cols=12 part=[] tiflash=False load=31.3s
+created ch50_test.customer_part2 cols=12 part=[] tiflash=True load=55.3s
+created ch50_test.district_part1 cols=9 part=[] tiflash=False load=0.1s
+NOTE ch50.district.d_next_o_id: MIN=MAX range (3001..3001), 4 range partitions impossible -> table left unpartitioned
+created ch50_test.district_part2 cols=4 part=['d_next_o_id'] tiflash=True load=0.3s
+created ch50_test.history_part1 cols=7 part=[] tiflash=False load=46.0s
+created ch50_test.history_part2 cols=7 part=['h_date', 'h_c_id'] tiflash=True load=41.5s
+created ch50_test.item_part1 cols=2 part=[] tiflash=False load=0.7s
+created ch50_test.item_part2 cols=4 part=[] tiflash=True load=1.2s
+created ch50_test.nation_part1 cols=2 part=[] tiflash=False load=0.0s
+created ch50_test.nation_part2 cols=3 part=[] tiflash=True load=0.1s
+created ch50_test.new_order_part1 cols=3 part=[] tiflash=False load=3.8s
+created ch50_test.new_order_part2 cols=3 part=[] tiflash=True load=3.7s
+created ch50_test.order_line_part1 cols=4 part=[] tiflash=False load=129.3s
+created ch50_test.order_line_part2 cols=10 part=['ol_delivery_d'] tiflash=True load=540.0s
+created ch50_test.orders_part1 cols=3 part=[] tiflash=False load=72.7s
+created ch50_test.orders_part2 cols=8 part=['o_ol_cnt'] tiflash=True load=52.3s
+created ch50_test.region_part1 cols=3 part=[] tiflash=False load=0.2s
+created ch50_test.region_part2 cols=1 part=[] tiflash=True load=0.4s
+created ch50_test.stock_part1 cols=13 part=[] tiflash=False load=107.5s
+created ch50_test.stock_part2 cols=6 part=[] tiflash=True load=58.0s
+created ch50_test.supplier_part1 cols=2 part=[] tiflash=False load=0.1s
+created ch50_test.supplier_part2 cols=6 part=['s_suppkey'] tiflash=True load=0.8s
+created ch50_test.warehouse_part1 cols=8 part=['w_id'] tiflash=False load=0.6s
+created ch50_test.warehouse_part2 cols=2 part=[] tiflash=True load=0.3s
+TiFlash replicas available after 10s
+ANALYZE done
+NOTE district_part2: PRIMARY KEY ['d_w_id', 'd_id'] demoted to non-unique KEY (partition cols ['d_next_o_id'] not contained)
+NOTE item_part2: partition keys ['i_im_id'] not in this part -> dropped (upstream DDL would fail)
+NOTE order_line_part2: PRIMARY KEY ['ol_w_id', 'ol_d_id', 'ol_o_id', 'ol_number'] demoted to non-unique KEY (partition cols ['ol_delivery_d'] not contained)
+NOTE orders_part2: PRIMARY KEY ['o_w_id', 'o_d_id', 'o_id'] demoted to non-unique KEY (partition cols ['o_ol_cnt'] not contained)
+rc=0 BUILD_S 1214

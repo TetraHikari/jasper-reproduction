@@ -1,0 +1,55 @@
+config: {'tp_clients': 0, 'ap_clients': 4, 'tp_ops': 0, 'ap_ops': 20}
+metric                                                     olap_only
+completion_time_s                                80.1247 ± 17.5229  
+ap_latency_avg_s                                  3.4493 ± 0.7445   
+ap_latency_p95_s                                 18.8734 ± 7.0788   
+ap_exec_only_avg_s(upstream timer)                3.0977 ± 0.8041   
+ap_during_tp_latency_avg_s                           nan ± nan      
+ap_during_tp_n                                    0.0000 ± 0.0000   
+tp_phase_s                                        0.0000 ± 0.0000   
+tp_throughput_tps                                    nan ± nan      
+tp_latency_avg_s                                     nan ± nan      
+tp_latency_p95_s                                     nan ± nan      
+tp_failed                                         0.0000 ± 0.0000   
+probe_visible_avg_s                               0.1671 ± 0.0773   
+probe_visible_p95_s                               0.6287 ± 0.2879   
+prom_syncing_freshness_mean_s                     0.0090 ± 0.0010   
+prom_syncing_freshness_p99_s                      0.0524 ± 0.0022   
+prom_wait_index_mean_s                            0.0007 ± 0.0002   
+rss_peak_tikv_mb                               8669.1667 ± 3.3171   
+rss_peak_tiflash_mb                           12817.2667 ± 552.5847 
+rss_peak_tidb_mb                               4849.8000 ± 519.7018 
+rss_peak_clients_total_mb                       479.4000 ± 91.9007  
+rss_peak_host_used_mb                         27306.3000 ± 604.2008 
+upstream_sync_latency_wallclock_s                80.1250 ± 17.5229  
+
+per-query avg latency (s), mean over reps
+Q1          0.826
+Q2          1.038
+Q3          1.759
+Q4          1.193
+Q5          1.823
+Q6          1.159
+Q7          1.442
+Q8          1.557
+Q9         12.989
+Q10         1.873
+Q11         0.754
+Q12         1.071
+Q13         0.796
+Q14         0.966
+Q15         1.702
+Q16         4.318
+Q17         1.576
+Q18        11.221
+Q19         0.493
+Q20         1.148
+Q21        21.059
+Q22         0.861
+
+per-txn avg latency (s)
+new_order             nan
+payment               nan
+order_status          nan
+delivery              nan
+stock_level           nan

@@ -1,0 +1,15 @@
+created ch50_row.customer cols=21 part=[] tiflash=False load=387.3s
+created ch50_row.district cols=11 part=[] tiflash=False load=5.9s
+created ch50_row.history cols=8 part=[] tiflash=False load=98.3s
+created ch50_row.item cols=5 part=[] tiflash=False load=1.8s
+created ch50_row.nation cols=4 part=[] tiflash=False load=0.0s
+created ch50_row.new_order cols=3 part=[] tiflash=False load=8.9s
+created ch50_row.order_line cols=10 part=[] tiflash=False load=320.4s
+created ch50_row.orders cols=8 part=[] tiflash=False load=44.8s
+created ch50_row.region cols=3 part=[] tiflash=False load=0.0s
+created ch50_row.stock cols=17 part=[] tiflash=False load=231.1s
+created ch50_row.supplier cols=7 part=[] tiflash=False load=0.2s
+created ch50_row.warehouse cols=9 part=[] tiflash=False load=0.1s
+TiFlash replicas available after 0s
+ANALYZE done
+rc=0 BUILD_S 1163

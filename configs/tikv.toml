@@ -1,0 +1,4 @@
+# Step 3b (CHANGES E7): explicit memory limits for the 16 vCPU / 123 GB box
+memory-usage-limit = "40GiB"
+[storage.block-cache]
+capacity = "24GiB"

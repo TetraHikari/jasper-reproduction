@@ -1,0 +1,82 @@
+Exception in thread Thread-1 (freshness_probe):
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/threading.py", line 1016, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.10/threading.py", line 953, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/ubuntu/Jasper-repro/jasper_repro/htap_driver.py", line 108, in freshness_probe
+    rc.execute("SELECT COALESCE(MAX(id),0) FROM fresh_probe")
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/mysql/connector/cursor.py", line 416, in execute
+    self._connection.cmd_query(
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/mysql/connector/_decorating.py", line 89, in handle_cnx_method
+    raise err
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/mysql/connector/_decorating.py", line 85, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/mysql/connector/connection.py", line 984, in cmd_query
+    result = self._handle_result(
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/mysql/connector/_decorating.py", line 89, in handle_cnx_method
+    raise err
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/mysql/connector/_decorating.py", line 85, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/mysql/connector/connection.py", line 745, in _handle_result
+    raise get_exception(packet)
+mysql.connector.errors.DatabaseError: 1105 (HY000): receive Regions with no peer
+{
+ "completion_time_s": 1.446986436843872,
+ "tp_phase_s": 1.4469678401947021,
+ "tp_committed": 40,
+ "tp_failed": 0,
+ "tp_throughput_tps": 27.64401453083964,
+ "tp_latency_avg_s": 0.13495672345161439,
+ "tp_latency_p95_s": 0.28476786613464355,
+ "ap_done": 0,
+ "ap_failed": 40,
+ "ap_latency_avg_s": NaN,
+ "ap_latency_p95_s": NaN,
+ "ap_exec_only_avg_s": NaN,
+ "ap_throughput_qps": 0.0,
+ "ap_during_tp_n": 0,
+ "ap_during_tp_latency_avg_s": NaN,
+ "errors": {
+  "DatabaseError:Q22": 3,
+  "DatabaseError:Q6": 1,
+  "DatabaseError:Q1": 2,
+  "DatabaseError:Q13": 4,
+  "DatabaseError:Q10": 3,
+  "DatabaseError:Q4": 2,
+  "DatabaseError:Q11": 2,
+  "DatabaseError:Q17": 1,
+  "DatabaseError:Q2": 3,
+  "DatabaseError:Q3": 3,
+  "DatabaseError:Q21": 2,
+  "DatabaseError:Q19": 2,
+  "DatabaseError:Q20": 2,
+  "DatabaseError:Q18": 2,
+  "DatabaseError:Q16": 1,
+  "DatabaseError:Q7": 3,
+  "DatabaseError:Q15": 3,
+  "DatabaseError:Q5": 1
+ },
+ "freshness_probe": {
+  "n": 0,
+  "avg_s": NaN,
+  "p95_s": NaN,
+  "max_s": NaN
+ },
+ "system": "sync_off",
+ "db": "ch50",
+ "oltp_module": "test_tidb",
+ "olap_sql": "/home/ubuntu/Jasper/dev/workload/workloadd.sql",
+ "tp_clients": 4,
+ "ap_clients": 4,
+ "tp_ops": 10,
+ "ap_ops": 10,
+ "seed": 2,
+ "tag": "sync_off_rep2",
+ "max_w_id": 50,
+ "tp_db": "ch50_row",
+ "t_start_unix": 1795958728.9799938,
+ "t_end_unix": 1795958730.426997
+}

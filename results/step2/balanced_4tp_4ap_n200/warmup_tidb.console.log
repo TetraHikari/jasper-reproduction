@@ -1,0 +1,36 @@
+{
+ "completion_time_s": 155.7175076007843,
+ "tp_phase_s": 76.52764964103699,
+ "tp_committed": 798,
+ "tp_failed": 2,
+ "tp_throughput_tps": 10.427603666689413,
+ "tp_latency_avg_s": 0.372399487889799,
+ "tp_latency_p95_s": 0.8762826919555664,
+ "ap_done": 800,
+ "ap_failed": 0,
+ "ap_latency_avg_s": 0.7606715354323387,
+ "ap_latency_p95_s": 2.2210545539855957,
+ "ap_exec_only_avg_s": 0.3320918455719948,
+ "ap_throughput_qps": 5.13750837864021,
+ "errors": {
+  "IntegrityError:new_order": 2
+ },
+ "freshness_probe": {
+  "n": 152,
+  "avg_s": 0.01959658767047681,
+  "p95_s": 0.08632373809814453,
+  "max_s": 0.15479135513305664
+ },
+ "system": "tidb",
+ "db": "ch_tidb",
+ "oltp_module": "test_tidb",
+ "olap_sql": "/home/ubuntu/Jasper/dev/workload/workloadd.sql",
+ "tp_clients": 4,
+ "ap_clients": 4,
+ "tp_ops": 200,
+ "ap_ops": 200,
+ "seed": 0,
+ "tag": "warmup_tidb",
+ "t_start_unix": 1795944631.2730348,
+ "t_end_unix": 1795944786.9907713
+}

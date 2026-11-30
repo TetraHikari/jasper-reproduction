@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/home/ubuntu/Jasper-repro/jasper_repro/htap_driver.py", line 242, in <module>
+    main()
+  File "/home/ubuntu/Jasper-repro/jasper_repro/htap_driver.py", line 232, in main
+    with open(os.path.join(a.out, f"{a.tag}.ops.csv"), "w", newline="") as f:
+FileNotFoundError: [Errno 2] No such file or directory: '/home/ubuntu/Jasper-repro/results/step3/e1_50wh/tpap1to1_t8/sync_on_rep3.ops.csv'

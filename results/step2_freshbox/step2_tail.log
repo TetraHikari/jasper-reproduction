@@ -1,0 +1,212 @@
+warehouse 1 done 3.9 s
+warehouse 2 done 7.9 s
+warehouse 3 done 12.0 s
+warehouse 4 done 16.0 s
+SELECT MIN(o_entry_d), MAX(o_entry_d), AVG(o_entry_d > '2024-10-28 17:00:00') FROM orders -> [(datetime.datetime(2024, 10, 23, 17, 3, 49), datetime.datetime(2024, 10, 30, 16, 9, 24), Decimal('0.2804'))]
+SELECT COUNT(ol_delivery_d), AVG(ol_delivery_d > '2024-10-28 17:00:00'), SUM(ol_delivery_d >= '2024-10-23 17:00:00' AND ol_delivery_d < '2024-10-28 17:00:00') FROM order_line -> [(839257, Decimal('0.2817'), Decimal('602874'))]
+SELECT COUNT(*) FROM order_line ol JOIN orders o ON o.o_w_id=ol.ol_w_id AND o.o_d_id=ol.ol_d_id AND o.o_id=ol.ol_o_id WHERE ol.ol_delivery_d <> o.o_entry_d -> [(0,)]
+total 23.1 s
+rc=0 wall_s=125.107569110
+run2 wall_s=127.098550520
+run3 wall_s=142.867526122
+table       | ours: split? / part / replica-part           | authors(hardcoded): part1-only cols | part2 cols
+customer    | full=True rm=[] pk=[] rpk=['c_id', 'c_w_id'] | part1-only=['c_street_1', 'c_street_2', 'c_zip', 'c_since', 'c_credit', 'c_credit_lim', 'c_discount', 'c_delivery_cnt', 'c_data'] | part2=['c_first', 'c_middle', 'c_last', 'c_city', 'c_state', 'c_phone', 'c_balance', 'c_ytd_payment', 'c_payment_cnt'] | referenced parts=['part2']
+district    | full=False rm=['d_w_id', 'd_city', 'd_tax'] pk=[] rpk=[] | part1-only=['d_name', 'd_street_1', 'd_street_2', 'd_city', 'd_state', 'd_zip', 'd_tax'] | part2=['d_ytd', 'd_next_o_id'] | referenced parts=['part2']
+history     | full=True rm=[] pk=[] rpk=['h_c_d_id'] | part1-only=['h_data'] | part2=['h_amount'] | referenced parts=['part1', 'part2']
+item        | full=True rm=[] pk=[] rpk=[] | part1-only=['i_im_id'] | part2=['i_name', 'i_price', 'i_data'] | referenced parts=['part2']
+nation      | full=True rm=[] pk=[] rpk=[] | part1-only=['n_comment'] | part2=['n_name', 'n_regionkey'] | referenced parts=['part2']
+new_order   | full=False rm=['no_d_id'] pk=['no_d_id'] rpk=[] | part1-only=[] | part2=[] | referenced parts=['part2']
+order_line  | full=True rm=[] pk=[] rpk=['ol_delivery_d'] | part1-only=[] | part2=['ol_i_id', 'ol_supply_w_id', 'ol_delivery_d', 'ol_quantity', 'ol_amount', 'ol_dist_info'] | referenced parts=['part2']
+orders      | full=False rm=['o_c_id', 'o_ol_cnt'] pk=[] rpk=['o_ol_cnt', 'o_id'] | part1-only=[] | part2=['o_c_id', 'o_entry_d', 'o_carrier_id', 'o_ol_cnt', 'o_all_local'] | referenced parts=['part1', 'part2']
+region      | full=True rm=[] pk=[] rpk=[] | part1-only=['r_name', 'r_comment'] | part2=[] | referenced parts=['part1']
+stock       | full=False rm=['s_dist_01'] pk=[] rpk=[] | part1-only=['s_dist_01', 's_dist_02', 's_dist_03', 's_dist_04', 's_dist_05', 's_dist_06', 's_dist_07', 's_dist_08', 's_dist_09', 's_dist_10', 's_data'] | part2=['s_quantity', 's_ytd', 's_order_cnt', 's_remote_cnt'] | referenced parts=['part2']
+supplier    | full=False rm=['s_phone'] pk=[] rpk=['s_nationkey'] | part1-only=['s_acctbal'] | part2=['s_name', 's_address', 's_nationkey', 's_phone', 's_comment'] | referenced parts=['part2']
+warehouse   | full=True rm=[] pk=[] rpk=[] | part1-only=['w_name', 'w_street_1', 'w_street_2', 'w_city', 'w_state', 'w_zip', 'w_tax'] | part2=['w_ytd'] | referenced parts=['part2']
+created ch_tidb.customer cols=21 part=[] tiflash=True load=4.6s
+created ch_tidb.district cols=11 part=[] tiflash=True load=0.1s
+created ch_tidb.history cols=8 part=[] tiflash=True load=2.5s
+created ch_tidb.item cols=5 part=[] tiflash=True load=1.0s
+created ch_tidb.nation cols=4 part=[] tiflash=True load=0.1s
+created ch_tidb.new_order cols=3 part=[] tiflash=True load=0.4s
+created ch_tidb.order_line cols=10 part=[] tiflash=True load=12.8s
+created ch_tidb.orders cols=8 part=[] tiflash=True load=2.1s
+created ch_tidb.region cols=3 part=[] tiflash=True load=0.1s
+created ch_tidb.stock cols=17 part=[] tiflash=True load=7.4s
+created ch_tidb.supplier cols=7 part=[] tiflash=True load=0.2s
+created ch_tidb.warehouse cols=9 part=[] tiflash=True load=0.1s
+TiFlash replicas available after 10s
+ANALYZE done
+created ch_test.customer_part1 cols=12 part=[] tiflash=False load=1.9s
+created ch_test.customer_part2 cols=12 part=['c_id', 'c_w_id'] tiflash=True load=2.2s
+created ch_test.district_part1 cols=9 part=[] tiflash=False load=0.0s
+created ch_test.district_part2 cols=4 part=[] tiflash=True load=0.1s
+created ch_test.history_part1 cols=7 part=[] tiflash=False load=2.4s
+created ch_test.history_part2 cols=7 part=['h_c_d_id'] tiflash=True load=2.3s
+created ch_test.item_part1 cols=2 part=[] tiflash=False load=0.7s
+created ch_test.item_part2 cols=4 part=[] tiflash=True load=1.0s
+created ch_test.nation_part1 cols=2 part=[] tiflash=False load=0.0s
+created ch_test.nation_part2 cols=3 part=[] tiflash=True load=0.1s
+created ch_test.new_order_part1 cols=3 part=['no_d_id'] tiflash=False load=0.3s
+created ch_test.new_order_part2 cols=3 part=[] tiflash=True load=0.4s
+created ch_test.order_line_part1 cols=4 part=[] tiflash=False load=9.8s
+created ch_test.order_line_part2 cols=10 part=['ol_delivery_d'] tiflash=True load=19.0s
+created ch_test.orders_part1 cols=3 part=[] tiflash=False load=4.7s
+created ch_test.orders_part2 cols=8 part=['o_ol_cnt', 'o_id'] tiflash=True load=2.6s
+created ch_test.region_part1 cols=3 part=[] tiflash=False load=0.0s
+created ch_test.region_part2 cols=1 part=[] tiflash=True load=0.1s
+created ch_test.stock_part1 cols=13 part=[] tiflash=False load=7.1s
+created ch_test.stock_part2 cols=6 part=[] tiflash=True load=3.5s
+created ch_test.supplier_part1 cols=2 part=[] tiflash=False load=0.1s
+created ch_test.supplier_part2 cols=6 part=['s_nationkey'] tiflash=True load=0.3s
+created ch_test.warehouse_part1 cols=8 part=[] tiflash=False load=0.0s
+created ch_test.warehouse_part2 cols=2 part=[] tiflash=True load=0.1s
+TiFlash replicas available after 10s
+ANALYZE done
+NOTE order_line_part2: PRIMARY KEY ['ol_w_id', 'ol_d_id', 'ol_o_id', 'ol_number'] demoted to non-unique KEY (partition cols ['ol_delivery_d'] not contained)
+NOTE orders_part2: PRIMARY KEY ['o_w_id', 'o_d_id', 'o_id'] demoted to non-unique KEY (partition cols ['o_ol_cnt', 'o_id'] not contained)
+NOTE supplier_part2: PRIMARY KEY ['s_suppkey'] demoted to non-unique KEY (partition cols ['s_nationkey'] not contained)
+created ch_own.customer cols=21 part=[] tiflash=True load=3.5s
+created ch_own.district_part1 cols=4 part=[] tiflash=False load=0.0s
+created ch_own.district_part2 cols=9 part=[] tiflash=True load=0.1s
+created ch_own.history cols=8 part=[] tiflash=True load=2.4s
+created ch_own.item cols=5 part=[] tiflash=True load=1.0s
+created ch_own.nation cols=4 part=[] tiflash=True load=0.1s
+created ch_own.new_order_part1 cols=3 part=['no_d_id'] tiflash=False load=0.3s
+created ch_own.new_order_part2 cols=3 part=[] tiflash=True load=0.4s
+created ch_own.order_line cols=10 part=[] tiflash=True load=12.9s
+created ch_own.orders_part1 cols=5 part=[] tiflash=False load=1.9s
+created ch_own.orders_part2 cols=6 part=['o_id'] tiflash=True load=1.7s
+created ch_own.region cols=3 part=[] tiflash=True load=0.1s
+created ch_own.stock_part1 cols=3 part=[] tiflash=False load=3.0s
+created ch_own.stock_part2 cols=16 part=[] tiflash=True load=6.0s
+created ch_own.supplier_part1 cols=2 part=[] tiflash=False load=0.1s
+created ch_own.supplier_part2 cols=6 part=['s_nationkey'] tiflash=True load=0.3s
+created ch_own.warehouse cols=9 part=[] tiflash=True load=0.1s
+TiFlash replicas available after 10s
+ANALYZE done
+NOTE customer: full replica -> replica_partition_keys ['c_id', 'c_w_id'] ignored (as upstream)
+NOTE history: full replica -> replica_partition_keys ['h_c_d_id'] ignored (as upstream)
+NOTE order_line: full replica -> replica_partition_keys ['ol_delivery_d'] ignored (as upstream)
+NOTE orders_part2: partition keys ['o_ol_cnt'] not in this part -> dropped (upstream DDL would fail)
+NOTE supplier_part2: PRIMARY KEY ['s_suppkey'] demoted to non-unique KEY (partition cols ['s_nationkey'] not contained)
+Q2: 'europ%' -> 'EUROP%'
+Q3: 'a%' -> 'A%'
+Q5: 'europe' -> 'EUROPE'
+Q7: 'canada' -> 'CANADA', 'germany' -> 'GERMANY'
+Q8: 'europe' -> 'EUROPE', 'germany' -> 'GERMANY'
+Q9: '%bb' -> '%BB'
+Q11: 'germany' -> 'GERMANY'
+Q14: 'pr%' -> 'PR%'
+Q20: 'germany' -> 'GERMANY'
+Q21: 'germany' -> 'GERMANY'
+wrote /home/ubuntu/Jasper-repro/sql/workloadd_rewrite_0325_casefixed.sql
+Q1     0.031s     15r 78c4ff7ef4 tiflash |   0.018s     15r 78c4ff7ef4 tiflash |   0.018s     15r 78c4ff7ef4 tiflash
+Q2     0.162s    956r 55cfcfd9f0 tiflash |   0.062s    956r 55cfcfd9f0 tiflash/tikv |   0.026s      0r d751713988 tiflash/tikv
+Q3     0.054s    360r 9c228200ec tiflash |   0.061s    360r 9c228200ec tiflash |   0.013s      0r d751713988 tiflash/tikv
+Q4     0.045s     11r cf448672a3 tiflash |   0.045s     11r cf448672a3 tiflash |   0.041s     11r cf448672a3 tiflash
+Q5     0.088s      0r d751713988 tiflash |   0.081s      0r d751713988 tiflash/tikv |   0.085s      0r d751713988 tiflash/tikv
+Q6     0.028s      1r 8a5f5cb1eb tiflash |   0.026s      1r 8a5f5cb1eb tiflash |   0.025s      1r 8a5f5cb1eb tiflash
+Q7     0.078s      0r d751713988 tiflash |   0.077s      0r d751713988 tiflash |   0.069s      0r d751713988 tiflash/tikv
+Q8     0.057s      0r d751713988 tiflash/tikv |   0.073s      0r d751713988 tiflash/tikv |   0.076s      0r d751713988 tiflash/tikv
+Q9     0.380s     25r 534e0f93b5 tiflash |   0.343s     25r 534e0f93b5 tiflash |   0.253s     24r 70e16a6b1c tiflash
+Q10    0.072s      0r d751713988 tiflash |   0.068s      0r d751713988 tiflash |   0.072s      0r d751713988 tiflash
+Q11    0.048s      0r d751713988  |   0.062s      0r d751713988  |   0.059s      0r d751713988 
+Q12    0.052s     11r c0707bd53d tiflash |   0.054s     11r c0707bd53d tiflash |   0.049s     11r c0707bd53d tiflash
+Q13    0.026s     16r f8176dc05c tiflash |   0.033s     16r f8176dc05c tiflash |   0.031s     16r f8176dc05c tiflash
+Q14    0.041s      1r fd44bede8a tiflash |   0.024s      1r fd44bede8a tiflash |   0.026s      1r fd44bede8a tiflash
+Q15    0.137s   9999r c2527cfb4a tiflash |   0.133s   9999r c2527cfb4a tiflash |   0.140s   9999r c2527cfb4a tiflash
+Q16    0.891s  99980r 1721de357d tiflash |   0.871s  99980r 1721de357d tiflash |   0.862s  99980r 1721de357d tiflash
+Q17    0.101s      1r fd44bede8a tiflash |   0.098s      1r fd44bede8a tiflash |   0.090s      1r fd44bede8a tiflash
+Q18    0.480s  36000r a0e28fd19f tiflash |   0.488s  36000r a0e28fd19f tiflash |   0.473s  36000r a0e28fd19f tiflash
+Q19    0.031s      1r e7672f9eb6 tiflash |   0.043s      1r e7672f9eb6 tiflash |   0.043s      1r e7672f9eb6 tiflash
+Q20    0.051s      5r bcce4cdc1c tiflash |   0.049s      5r bcce4cdc1c tiflash |   0.042s      0r d751713988 tiflash
+Q21    0.521s    396r e3be494760 tiflash |   0.345s    396r e3be494760 tiflash |   0.025s      0r d751713988 tiflash/tikv
+Q22    0.031s      0r d751713988 tiflash/tikv |   0.024s      0r d751713988 tiflash/tikv |   0.024s      0r d751713988 tiflash/tikv
+09:15:54 start warmup_tidb
+09:18:32 done warmup_tidb rc=0
+09:18:42 start warmup_jasper
+09:21:29 done warmup_jasper rc=0
+09:21:39 start tidb_rep1
+09:24:34 done tidb_rep1 rc=0
+09:24:44 start jasper_rep1
+09:27:48 done jasper_rep1 rc=0
+09:27:58 start jasper_upstreamsql_rep1
+09:30:59 done jasper_upstreamsql_rep1 rc=0
+09:31:09 start tidb_rep2
+09:34:02 done tidb_rep2 rc=0
+09:34:12 start jasper_rep2
+09:37:11 done jasper_rep2 rc=0
+09:37:21 start jasper_upstreamsql_rep2
+09:40:13 done jasper_upstreamsql_rep2 rc=0
+09:40:23 start tidb_rep3
+09:43:13 done tidb_rep3 rc=0
+09:43:23 start jasper_rep3
+09:46:08 done jasper_rep3 rc=0
+09:46:18 start jasper_upstreamsql_rep3
+09:48:58 done jasper_upstreamsql_rep3 rc=0
+09:49:08 ALL DONE
+09:50:51 start warmup_jasper_nopart
+09:53:29 done warmup_jasper_nopart rc=0
+09:53:39 start jasper_nopart_rep1
+09:56:33 done jasper_nopart_rep1 rc=0
+09:56:43 start jasper_nopart_rep2
+09:59:32 done jasper_nopart_rep2 rc=0
+09:59:42 start jasper_nopart_rep3
+10:02:33 done jasper_nopart_rep3 rc=0
+10:02:43 ALL DONE
+config: {'tp_clients': 4, 'ap_clients': 4, 'tp_ops': 200, 'ap_ops': 200}
+metric                                                          tidb                        jasper                 jasper_nopart            jasper_upstreamsql             %vs tidb jasper      %vs tidb jasper_nopart %vs tidb jasper_upstreamsql
+completion_time_s                               156.3269 ± 2.5081             160.0013 ± 9.9753             155.2127 ± 2.6475             154.5168 ± 10.0294                          2.4%                       -0.7%                       -1.2%
+ap_latency_avg_s                                  0.7452 ± 0.0078               0.7628 ± 0.0378               0.7404 ± 0.0157               0.7423 ± 0.0410                           2.4%                       -0.6%                       -0.4%
+ap_latency_p95_s                                  3.0651 ± 0.7636               4.0961 ± 1.9161               2.7044 ± 0.8482               3.6653 ± 1.1591                          33.6%                      -11.8%                       19.6%
+ap_exec_only_avg_s(upstream timer)                0.2752 ± 0.0122               0.2198 ± 0.0097               0.2690 ± 0.0150               0.1866 ± 0.0039                         -20.1%                       -2.3%                      -32.2%
+ap_during_tp_latency_avg_s                        1.4103 ± 0.4420               1.3392 ± 0.4085               1.4010 ± 0.4027               1.3322 ± 0.3678                          -5.0%                       -0.7%                       -5.5%
+ap_during_tp_n                                  216.3333 ± 59.0790            244.6667 ± 66.5307            211.6667 ± 57.0117            242.3333 ± 60.4676                         13.1%                       -2.2%                       12.0%
+tp_phase_s                                       68.1587 ± 3.2789              76.3098 ± 4.5275              68.3638 ± 5.5433              75.7751 ± 4.1846                          12.0%                        0.3%                       11.2%
+tp_throughput_tps                                11.7506 ± 0.5684              10.4995 ± 0.6233              11.7308 ± 0.8928              10.5699 ± 0.5738                         -10.6%                       -0.2%                      -10.0%
+tp_latency_avg_s                                  0.3244 ± 0.0128               0.3671 ± 0.0086               0.3267 ± 0.0211               0.3642 ± 0.0089                          13.2%                        0.7%                       12.3%
+tp_latency_p95_s                                  0.7966 ± 0.0182               0.8852 ± 0.0252               0.8070 ± 0.0179               0.8688 ± 0.0225                          11.1%                        1.3%                        9.1%
+tp_failed                                         0.3333 ± 0.5774               0.6667 ± 0.5774               1.3333 ± 1.5275               0.6667 ± 0.5774                         100.0%                      300.0%                      100.0%
+probe_visible_avg_s                               0.0102 ± 0.0012               0.0118 ± 0.0023               0.0106 ± 0.0008               0.0092 ± 0.0005                          15.5%                        4.1%                       -9.2%
+probe_visible_p95_s                               0.0248 ± 0.0049               0.0395 ± 0.0170               0.0280 ± 0.0025               0.0206 ± 0.0021                          59.5%                       13.1%                      -16.7%
+prom_syncing_freshness_mean_s                     0.0025 ± 0.0001               0.0032 ± 0.0002               0.0021 ± 0.0001               0.0028 ± 0.0001                          28.5%                      -13.1%                       11.4%
+prom_syncing_freshness_p99_s                      0.0174 ± 0.0024               0.0177 ± 0.0021               0.0158 ± 0.0001               0.0177 ± 0.0030                           2.0%                       -8.9%                        1.7%
+prom_wait_index_mean_s                            0.0001 ± 0.0000               0.0002 ± 0.0000               0.0001 ± 0.0001               0.0001 ± 0.0000                          24.7%                       -4.6%                      -27.8%
+rss_peak_tikv_mb                                     nan ± nan                     nan ± nan                     nan ± nan                     nan ± nan                              nan%                        nan%                        nan%
+rss_peak_tiflash_mb                                  nan ± nan                     nan ± nan                     nan ± nan                     nan ± nan                              nan%                        nan%                        nan%
+rss_peak_tidb_mb                                     nan ± nan                     nan ± nan                     nan ± nan                     nan ± nan                              nan%                        nan%                        nan%
+rss_peak_clients_total_mb                            nan ± nan                     nan ± nan                     nan ± nan                     nan ± nan                              nan%                        nan%                        nan%
+rss_peak_host_used_mb                                nan ± nan                     nan ± nan                     nan ± nan                     nan ± nan                              nan%                        nan%                        nan%
+upstream_sync_latency_wallclock_s               156.3272 ± 2.5081             160.0016 ± 9.9753             155.2130 ± 2.6475             154.5184 ± 10.0296                          2.4%                       -0.7%                       -1.2%
+
+per-query avg latency (s), mean over reps
+Q1          0.194       0.105       0.188       0.102
+Q2          0.269       0.253       0.236       0.135
+Q3          0.281       0.242       0.275       0.188
+Q4          0.207       0.164       0.211       0.167
+Q5          0.268       0.221       0.247       0.216
+Q6          0.185       0.131       0.187       0.121
+Q7          0.258       0.226       0.255       0.215
+Q8          0.247       0.225       0.250       0.210
+Q9          0.700       0.531       0.695       0.440
+Q10         0.246       0.213       0.246       0.208
+Q11         0.186       0.202       0.189       0.185
+Q12         0.228       0.164       0.213       0.170
+Q13         0.125       0.135       0.121       0.134
+Q14         0.194       0.109       0.205       0.114
+Q15         0.255       0.174       0.245       0.174
+Q16         6.359       7.412       6.480       7.683
+Q17         0.360       0.247       0.333       0.245
+Q18         3.459       3.765       3.338       3.895
+Q19         0.196       0.158       0.188       0.144
+Q20         0.247       0.166       0.242       0.147
+Q21         0.919       0.714       0.890       0.133
+Q22         0.124       0.126       0.131       0.120
+
+per-txn avg latency (s)
+new_order          0.0872      0.0900      0.0884      0.0878
+payment            0.6398      0.6682      0.6426      0.6656
+order_status       0.1189      0.1137      0.1167      0.0998
+delivery           0.1739      0.9615      0.1764      0.9487
+stock_level        0.0749      0.0756      0.0772      0.0783
+EXIT=0

@@ -1,0 +1,29 @@
+created ch_test.customer_part1 cols=12 part=[] tiflash=False load=2.1s
+created ch_test.customer_part2 cols=12 part=['c_id', 'c_w_id'] tiflash=True load=2.9s
+created ch_test.district_part1 cols=9 part=[] tiflash=False load=0.0s
+created ch_test.district_part2 cols=4 part=[] tiflash=True load=0.1s
+created ch_test.history_part1 cols=7 part=[] tiflash=False load=3.0s
+created ch_test.history_part2 cols=7 part=['h_c_d_id'] tiflash=True load=2.7s
+created ch_test.item_part1 cols=2 part=[] tiflash=False load=0.8s
+created ch_test.item_part2 cols=4 part=[] tiflash=True load=1.1s
+created ch_test.nation_part1 cols=2 part=[] tiflash=False load=0.0s
+created ch_test.nation_part2 cols=3 part=[] tiflash=True load=0.1s
+created ch_test.new_order_part1 cols=3 part=['no_d_id'] tiflash=False load=0.3s
+created ch_test.new_order_part2 cols=3 part=[] tiflash=True load=0.4s
+created ch_test.order_line_part1 cols=4 part=[] tiflash=False load=11.1s
+created ch_test.order_line_part2 cols=10 part=['ol_delivery_d'] tiflash=True load=21.5s
+created ch_test.orders_part1 cols=3 part=[] tiflash=False load=4.9s
+created ch_test.orders_part2 cols=8 part=['o_ol_cnt', 'o_id'] tiflash=True load=2.9s
+created ch_test.region_part1 cols=3 part=[] tiflash=False load=0.0s
+created ch_test.region_part2 cols=1 part=[] tiflash=True load=0.1s
+created ch_test.stock_part1 cols=13 part=[] tiflash=False load=8.4s
+created ch_test.stock_part2 cols=6 part=[] tiflash=True load=4.3s
+created ch_test.supplier_part1 cols=2 part=[] tiflash=False load=0.1s
+created ch_test.supplier_part2 cols=6 part=['s_nationkey'] tiflash=True load=0.3s
+created ch_test.warehouse_part1 cols=8 part=[] tiflash=False load=0.0s
+created ch_test.warehouse_part2 cols=2 part=[] tiflash=True load=0.1s
+TiFlash replicas available after 10s
+ANALYZE done
+NOTE order_line_part2: PRIMARY KEY ['ol_w_id', 'ol_d_id', 'ol_o_id', 'ol_number'] demoted to non-unique KEY (partition cols ['ol_delivery_d'] not contained)
+NOTE orders_part2: PRIMARY KEY ['o_w_id', 'o_d_id', 'o_id'] demoted to non-unique KEY (partition cols ['o_ol_cnt', 'o_id'] not contained)
+NOTE supplier_part2: PRIMARY KEY ['s_suppkey'] demoted to non-unique KEY (partition cols ['s_nationkey'] not contained)

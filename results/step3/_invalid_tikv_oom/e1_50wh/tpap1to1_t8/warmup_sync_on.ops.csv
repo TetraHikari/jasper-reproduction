@@ -1,0 +1,81 @@
+kind,client,op,seq,t_start,latency_s,exec_only_s,rows,ok,err
+tp,3,new_order,0,0.0019061565399169922,0.0878896713256836,,,1,
+tp,1,new_order,0,0.0010561943054199219,0.100341796875,,,1,
+tp,0,payment,0,0.0006260871887207031,0.30344104766845703,,,1,
+tp,3,payment,1,0.08980560302734375,0.4889829158782959,,,1,
+tp,2,delivery,0,0.0015251636505126953,0.5788068771362305,,,1,
+tp,1,payment,1,0.10142183303833008,0.48354578018188477,,,1,
+tp,3,new_order,2,0.5788118839263916,0.12233328819274902,,,1,
+tp,2,delivery,1,0.5803420543670654,0.5503730773925781,,,1,
+tp,2,new_order,2,1.1307282447814941,0.19315433502197266,,,1,
+tp,0,payment,1,0.3040802478790283,1.0235893726348877,,,1,
+tp,1,payment,2,0.5849757194519043,0.755598783493042,,,1,
+tp,0,new_order,2,1.3276796340942383,0.10839962959289551,,,1,
+tp,2,new_order,3,1.3238933086395264,0.13326811790466309,,,1,
+tp,1,new_order,3,1.3405876159667969,0.1299889087677002,,,1,
+tp,0,new_order,3,1.4360909461975098,0.1275181770324707,,,1,
+ap,0,Q14,0,0.002803325653076172,1.614623785018921,1.614353895187378,1,1,
+tp,3,payment,3,0.701160192489624,1.1269888877868652,,,1,
+tp,1,payment,4,1.4705889225006104,0.4380483627319336,,,1,
+tp,2,payment,4,1.4571771621704102,0.4528789520263672,,,1,
+tp,0,payment,4,1.5636217594146729,0.4453883171081543,,,1,
+tp,1,new_order,5,1.9086496829986572,0.12195467948913574,,,1,
+tp,0,new_order,5,2.009021043777466,0.21373963356018066,,,1,
+tp,3,payment,4,1.828162431716919,0.417726993560791,,,1,
+tp,2,payment,5,1.9100656509399414,0.3692162036895752,,,1,
+ap,0,Q22,1,1.6174421310424805,0.6659579277038574,0.6658036708831787,0,1,
+tp,1,payment,6,2.0306191444396973,0.3685111999511719,,,1,
+tp,3,new_order,5,2.2459025382995605,0.16900110244750977,,,1,
+tp,3,new_order,6,2.4149160385131836,0.1838991641998291,,,1,
+ap,1,Q2,0,0.003111124038696289,2.6742568016052246,2.5052947998046875,1740,1,
+tp,2,payment,6,2.2792930603027344,0.4546926021575928,,,1,
+tp,0,payment,6,2.2227721214294434,0.5359911918640137,,,1,
+tp,2,new_order,7,2.733997106552124,0.13968181610107422,,,1,
+tp,0,new_order,7,2.7587735652923584,0.15459012985229492,,,1,
+tp,3,payment,7,2.598827600479126,0.7058022022247314,,,1,
+tp,1,payment,7,2.399142026901245,0.945667028427124,,,1,
+tp,2,payment,8,2.873690605163574,0.5192151069641113,,,1,
+tp,0,payment,8,2.9133777618408203,0.48998022079467773,,,1,
+tp,3,new_order,8,3.3046398162841797,0.11480951309204102,,,1,
+tp,1,new_order,8,3.3448219299316406,0.1302649974822998,,,1,
+tp,3,new_order,9,3.419477939605713,0.12385082244873047,,,1,
+tp,1,new_order,9,3.475097417831421,0.10761499404907227,,,1,
+tp,0,payment,9,3.4033689498901367,0.3424551486968994,,,1,
+tp,2,payment,9,3.392916202545166,0.40288400650024414,,,1,
+ap,0,Q4,2,2.2834150791168213,4.746937990188599,4.6625306606292725,11,1,
+ap,1,Q7,1,2.677382707595825,4.3684022426605225,4.2688610553741455,0,1,
+ap,2,Q17,0,0.0033423900604248047,7.072814226150513,7.072406768798828,1,1,
+ap,3,Q16,0,0.003713369369506836,7.440454959869385,4.152710914611816,99974,1,
+ap,1,Q3,2,7.045801162719727,135.5303921699524,nan,-1,0,"DatabaseError:1105 (HY000): other error for mpp stream: Code: 0, e.displayText() = DB::Exception: server is busy: this task queued in "
+ap,3,Q18,1,7.444183111190796,139.33877539634705,nan,-1,0,"DatabaseError:1105 (HY000): other error for mpp stream: Code: 0, e.displayText() = DB::Exception: server is busy: this task queued in "
+ap,0,Q13,3,7.0303685665130615,195.3167383670807,nan,-1,0,"DatabaseError:1105 (HY000): other error for mpp stream: Code: 0, e.displayText() = DB::Exception: server is busy: this task queued in "
+ap,2,Q20,1,7.0761682987213135,217.83776354789734,nan,-1,0,"DatabaseError:1105 (HY000): other error for mpp stream: Code: 0, e.displayText() = DB::Exception: server is busy: this task queued in "
+ap,0,Q12,4,202.34712171554565,163.75072622299194,nan,-1,0,"DatabaseError:1105 (HY000): rpc error: code = Unavailable desc = closing transport due to: connection error: desc = ""error reading fro"
+ap,2,Q14,2,224.9139506816864,141.18415522575378,nan,-1,0,"DatabaseError:1105 (HY000): rpc error: code = Unavailable desc = closing transport due to: connection error: desc = ""error reading fro"
+ap,3,Q12,2,146.78297209739685,219.31529831886292,nan,-1,0,"DatabaseError:1105 (HY000): rpc error: code = Unavailable desc = closing transport due to: connection error: desc = ""error reading fro"
+ap,1,Q18,3,142.57621026039124,223.52220678329468,nan,-1,0,"DatabaseError:1105 (HY000): rpc error: code = Unavailable desc = closing transport due to: connection error: desc = ""error reading fro"
+ap,2,Q8,3,366.0981185436249,0.0031876564025878906,nan,-1,0,InterfaceError:2003: Can't connect to MySQL server on '127.0.0.1:4000' (Errno 111: Connection refused)
+ap,1,Q13,4,366.0984251499176,0.0031173229217529297,nan,-1,0,InterfaceError:2003: Can't connect to MySQL server on '127.0.0.1:4000' (Errno 111: Connection refused)
+ap,0,Q3,5,366.0978636741638,0.004113197326660156,nan,-1,0,InterfaceError:2003: Can't connect to MySQL server on '127.0.0.1:4000' (Errno 111: Connection refused)
+ap,1,Q6,5,366.10154843330383,0.0007381439208984375,nan,-1,0,InterfaceError:2003: Can't connect to MySQL server on '127.0.0.1:4000' (Errno 111: Connection refused)
+ap,3,Q8,3,366.09827876091003,0.004336118698120117,nan,-1,0,InterfaceError:2003: Can't connect to MySQL server on '127.0.0.1:4000' (Errno 111: Connection refused)
+ap,2,Q5,4,366.1013116836548,0.0015065670013427734,nan,-1,0,InterfaceError:2003: Can't connect to MySQL server on '127.0.0.1:4000' (Errno 111: Connection refused)
+ap,0,Q15,6,366.1019847393036,0.0014503002166748047,nan,-1,0,InterfaceError:2003: Can't connect to MySQL server on '127.0.0.1:4000' (Errno 111: Connection refused)
+ap,2,Q5,5,366.10282373428345,0.0008418560028076172,nan,-1,0,InterfaceError:2003: Can't connect to MySQL server on '127.0.0.1:4000' (Errno 111: Connection refused)
+ap,0,Q6,7,366.1034405231476,0.0005617141723632812,nan,-1,0,InterfaceError:2003: Can't connect to MySQL server on '127.0.0.1:4000' (Errno 111: Connection refused)
+ap,3,Q15,4,366.10262060165405,0.001641988754272461,nan,-1,0,InterfaceError:2003: Can't connect to MySQL server on '127.0.0.1:4000' (Errno 111: Connection refused)
+ap,1,Q14,6,366.1022925376892,0.0023293495178222656,nan,-1,0,InterfaceError:2003: Can't connect to MySQL server on '127.0.0.1:4000' (Errno 111: Connection refused)
+ap,2,Q9,6,366.10367035865784,0.0011332035064697266,nan,-1,0,InterfaceError:2003: Can't connect to MySQL server on '127.0.0.1:4000' (Errno 111: Connection refused)
+ap,1,Q12,7,366.1046268939972,0.0004661083221435547,nan,-1,0,InterfaceError:2003: Can't connect to MySQL server on '127.0.0.1:4000' (Errno 111: Connection refused)
+ap,2,Q16,7,366.10480785369873,0.0005371570587158203,nan,-1,0,InterfaceError:2003: Can't connect to MySQL server on '127.0.0.1:4000' (Errno 111: Connection refused)
+ap,0,Q18,8,366.1040070056915,0.0015566349029541016,nan,-1,0,InterfaceError:2003: Can't connect to MySQL server on '127.0.0.1:4000' (Errno 111: Connection refused)
+ap,2,Q5,8,366.10534858703613,0.0006201267242431641,nan,-1,0,InterfaceError:2003: Can't connect to MySQL server on '127.0.0.1:4000' (Errno 111: Connection refused)
+ap,3,Q15,5,366.10426807403564,0.0018906593322753906,nan,-1,0,InterfaceError:2003: Can't connect to MySQL server on '127.0.0.1:4000' (Errno 111: Connection refused)
+ap,2,Q21,9,366.10597252845764,0.00044274330139160156,nan,-1,0,InterfaceError:2003: Can't connect to MySQL server on '127.0.0.1:4000' (Errno 111: Connection refused)
+ap,0,Q14,9,366.1055681705475,0.001094818115234375,nan,-1,0,InterfaceError:2003: Can't connect to MySQL server on '127.0.0.1:4000' (Errno 111: Connection refused)
+ap,1,Q19,8,366.1050970554352,0.0017457008361816406,nan,-1,0,InterfaceError:2003: Can't connect to MySQL server on '127.0.0.1:4000' (Errno 111: Connection refused)
+ap,3,Q18,6,366.1061632633209,0.0009682178497314453,nan,-1,0,InterfaceError:2003: Can't connect to MySQL server on '127.0.0.1:4000' (Errno 111: Connection refused)
+ap,1,Q21,9,366.1068470478058,0.0005228519439697266,nan,-1,0,InterfaceError:2003: Can't connect to MySQL server on '127.0.0.1:4000' (Errno 111: Connection refused)
+ap,3,Q15,7,366.10713601112366,0.0006251335144042969,nan,-1,0,InterfaceError:2003: Can't connect to MySQL server on '127.0.0.1:4000' (Errno 111: Connection refused)
+ap,3,Q13,8,366.1077661514282,0.0002205371856689453,nan,-1,0,InterfaceError:2003: Can't connect to MySQL server on '127.0.0.1:4000' (Errno 111: Connection refused)
+ap,3,Q1,9,366.1079902648926,0.0001938343048095703,nan,-1,0,InterfaceError:2003: Can't connect to MySQL server on '127.0.0.1:4000' (Errno 111: Connection refused)

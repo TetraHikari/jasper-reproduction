@@ -1,0 +1,23 @@
+09:30:31 start warmup_tidb
+09:33:23 done warmup_tidb rc=0
+09:33:33 start warmup_jasper
+09:36:22 done warmup_jasper rc=0
+09:36:32 start tidb_rep1
+09:39:53 done tidb_rep1 rc=0
+09:40:03 start jasper_rep1
+09:43:17 done jasper_rep1 rc=0
+09:43:27 start jasper_upstreamsql_rep1
+09:46:41 done jasper_upstreamsql_rep1 rc=0
+09:46:51 start tidb_rep2
+09:49:55 done tidb_rep2 rc=0
+09:50:05 start jasper_rep2
+09:53:12 done jasper_rep2 rc=0
+09:53:22 start jasper_upstreamsql_rep2
+09:56:24 done jasper_upstreamsql_rep2 rc=0
+09:56:34 start tidb_rep3
+09:59:37 done tidb_rep3 rc=0
+09:59:47 start jasper_rep3
+10:02:46 done jasper_rep3 rc=0
+10:02:56 start jasper_upstreamsql_rep3
+10:05:54 done jasper_upstreamsql_rep3 rc=0
+10:06:04 ALL DONE

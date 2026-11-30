@@ -1,0 +1,9 @@
+10:07:59 start warmup_jasper_nopart
+10:10:50 done warmup_jasper_nopart rc=0
+10:11:00 start jasper_nopart_rep1
+10:14:06 done jasper_nopart_rep1 rc=0
+10:14:16 start jasper_nopart_rep2
+10:17:13 done jasper_nopart_rep2 rc=0
+10:17:23 start jasper_nopart_rep3
+10:20:24 done jasper_nopart_rep3 rc=0
+10:20:34 ALL DONE

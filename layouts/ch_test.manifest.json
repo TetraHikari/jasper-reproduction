@@ -1,0 +1,352 @@
+{
+  "config": "layouts/authors_derived_with_our_partitions.json",
+  "src": "ch",
+  "dst": "ch_test",
+  "tables": [
+    {
+      "table": "customer_part1",
+      "columns": [
+        "c_id",
+        "c_d_id",
+        "c_w_id",
+        "c_street_1",
+        "c_street_2",
+        "c_zip",
+        "c_since",
+        "c_credit",
+        "c_credit_lim",
+        "c_discount",
+        "c_delivery_cnt",
+        "c_data"
+      ],
+      "partition_keys": [],
+      "tiflash": false,
+      "ddl": "CREATE TABLE `customer_part1` (\n  `c_id` int(11) NOT NULL,\n  `c_d_id` int(11) NOT NULL,\n  `c_w_id` int(11) NOT NULL,\n  `c_street_1` varchar(20) DEFAULT NULL,\n  `c_street_2` varchar(20) DEFAULT NULL,\n  `c_zip` char(9) DEFAULT NULL,\n  `c_since` datetime DEFAULT NULL,\n  `c_credit` char(2) DEFAULT NULL,\n  `c_credit_lim` decimal(12,2) DEFAULT NULL,\n  `c_discount` decimal(4,4) DEFAULT NULL,\n  `c_delivery_cnt` int(11) DEFAULT NULL,\n  `c_data` varchar(500) DEFAULT NULL,\n  PRIMARY KEY (`c_w_id`,`c_d_id`,`c_id`) /*T![clustered_index] CLUSTERED */\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin"
+    },
+    {
+      "table": "customer_part2",
+      "columns": [
+        "c_id",
+        "c_d_id",
+        "c_w_id",
+        "c_first",
+        "c_middle",
+        "c_last",
+        "c_city",
+        "c_state",
+        "c_phone",
+        "c_balance",
+        "c_ytd_payment",
+        "c_payment_cnt"
+      ],
+      "partition_keys": [
+        "c_id",
+        "c_w_id"
+      ],
+      "tiflash": true,
+      "ddl": "CREATE TABLE `customer_part2` (\n  `c_id` int(11) NOT NULL,\n  `c_d_id` int(11) NOT NULL,\n  `c_w_id` int(11) NOT NULL,\n  `c_first` varchar(16) DEFAULT NULL,\n  `c_middle` char(2) DEFAULT NULL,\n  `c_last` varchar(16) DEFAULT NULL,\n  `c_city` varchar(20) DEFAULT NULL,\n  `c_state` char(2) DEFAULT NULL,\n  `c_phone` char(16) DEFAULT NULL,\n  `c_balance` decimal(12,2) DEFAULT NULL,\n  `c_ytd_payment` decimal(12,2) DEFAULT NULL,\n  `c_payment_cnt` int(11) DEFAULT NULL,\n  PRIMARY KEY (`c_w_id`,`c_d_id`,`c_id`) /*T![clustered_index] CLUSTERED */,\n  KEY `idx_customer` (`c_w_id`,`c_d_id`,`c_last`,`c_first`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin\nPARTITION BY RANGE COLUMNS(c_id, c_w_id)\n(PARTITION `customer_part2_p0` VALUES LESS THAN (751, 2),\n PARTITION `customer_part2_p1` VALUES LESS THAN (1501, 3),\n PARTITION `customer_part2_p2` VALUES LESS THAN (2251, 4),\n PARTITION `customer_part2_p3` VALUES LESS THAN (MAXVALUE, MAXVALUE))"
+    },
+    {
+      "table": "district_part1",
+      "columns": [
+        "d_id",
+        "d_w_id",
+        "d_name",
+        "d_street_1",
+        "d_street_2",
+        "d_city",
+        "d_state",
+        "d_zip",
+        "d_tax"
+      ],
+      "partition_keys": [],
+      "tiflash": false,
+      "ddl": "CREATE TABLE `district_part1` (\n  `d_id` int(11) NOT NULL,\n  `d_w_id` int(11) NOT NULL,\n  `d_name` varchar(10) DEFAULT NULL,\n  `d_street_1` varchar(20) DEFAULT NULL,\n  `d_street_2` varchar(20) DEFAULT NULL,\n  `d_city` varchar(20) DEFAULT NULL,\n  `d_state` char(2) DEFAULT NULL,\n  `d_zip` char(9) DEFAULT NULL,\n  `d_tax` decimal(4,4) DEFAULT NULL,\n  PRIMARY KEY (`d_w_id`,`d_id`) /*T![clustered_index] CLUSTERED */\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin"
+    },
+    {
+      "table": "district_part2",
+      "columns": [
+        "d_id",
+        "d_w_id",
+        "d_ytd",
+        "d_next_o_id"
+      ],
+      "partition_keys": [],
+      "tiflash": true,
+      "ddl": "CREATE TABLE `district_part2` (\n  `d_id` int(11) NOT NULL,\n  `d_w_id` int(11) NOT NULL,\n  `d_ytd` decimal(12,2) DEFAULT NULL,\n  `d_next_o_id` int(11) DEFAULT NULL,\n  PRIMARY KEY (`d_w_id`,`d_id`) /*T![clustered_index] CLUSTERED */\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin"
+    },
+    {
+      "table": "history_part1",
+      "columns": [
+        "h_c_id",
+        "h_c_d_id",
+        "h_c_w_id",
+        "h_d_id",
+        "h_w_id",
+        "h_date",
+        "h_data"
+      ],
+      "partition_keys": [],
+      "tiflash": false,
+      "ddl": "CREATE TABLE `history_part1` (\n  `h_c_id` int(11) NOT NULL,\n  `h_c_d_id` int(11) NOT NULL,\n  `h_c_w_id` int(11) NOT NULL,\n  `h_d_id` int(11) NOT NULL,\n  `h_w_id` int(11) NOT NULL,\n  `h_date` datetime DEFAULT NULL,\n  `h_data` varchar(24) DEFAULT NULL,\n  KEY `idx_h_w_id` (`h_w_id`),\n  KEY `idx_h_c_w_id` (`h_c_w_id`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin"
+    },
+    {
+      "table": "history_part2",
+      "columns": [
+        "h_c_id",
+        "h_c_d_id",
+        "h_c_w_id",
+        "h_d_id",
+        "h_w_id",
+        "h_date",
+        "h_amount"
+      ],
+      "partition_keys": [
+        "h_c_d_id"
+      ],
+      "tiflash": true,
+      "ddl": "CREATE TABLE `history_part2` (\n  `h_c_id` int(11) NOT NULL,\n  `h_c_d_id` int(11) NOT NULL,\n  `h_c_w_id` int(11) NOT NULL,\n  `h_d_id` int(11) NOT NULL,\n  `h_w_id` int(11) NOT NULL,\n  `h_date` datetime DEFAULT NULL,\n  `h_amount` decimal(6,2) DEFAULT NULL,\n  KEY `idx_h_w_id` (`h_w_id`),\n  KEY `idx_h_c_w_id` (`h_c_w_id`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin\nPARTITION BY RANGE COLUMNS(h_c_d_id)\n(PARTITION `history_part2_p0` VALUES LESS THAN (3),\n PARTITION `history_part2_p1` VALUES LESS THAN (5),\n PARTITION `history_part2_p2` VALUES LESS THAN (7),\n PARTITION `history_part2_p3` VALUES LESS THAN (MAXVALUE))"
+    },
+    {
+      "table": "item_part1",
+      "columns": [
+        "i_id",
+        "i_im_id"
+      ],
+      "partition_keys": [],
+      "tiflash": false,
+      "ddl": "CREATE TABLE `item_part1` (\n  `i_id` int(11) NOT NULL,\n  `i_im_id` int(11) DEFAULT NULL,\n  PRIMARY KEY (`i_id`) /*T![clustered_index] CLUSTERED */\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin"
+    },
+    {
+      "table": "item_part2",
+      "columns": [
+        "i_id",
+        "i_name",
+        "i_price",
+        "i_data"
+      ],
+      "partition_keys": [],
+      "tiflash": true,
+      "ddl": "CREATE TABLE `item_part2` (\n  `i_id` int(11) NOT NULL,\n  `i_name` varchar(24) DEFAULT NULL,\n  `i_price` decimal(5,2) DEFAULT NULL,\n  `i_data` varchar(50) DEFAULT NULL,\n  PRIMARY KEY (`i_id`) /*T![clustered_index] CLUSTERED */\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin"
+    },
+    {
+      "table": "nation_part1",
+      "columns": [
+        "n_nationkey",
+        "n_comment"
+      ],
+      "partition_keys": [],
+      "tiflash": false,
+      "ddl": "CREATE TABLE `nation_part1` (\n  `N_NATIONKEY` bigint(20) NOT NULL,\n  `N_COMMENT` varchar(152) DEFAULT NULL,\n  PRIMARY KEY (`N_NATIONKEY`) /*T![clustered_index] CLUSTERED */\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin"
+    },
+    {
+      "table": "nation_part2",
+      "columns": [
+        "n_nationkey",
+        "n_name",
+        "n_regionkey"
+      ],
+      "partition_keys": [],
+      "tiflash": true,
+      "ddl": "CREATE TABLE `nation_part2` (\n  `N_NATIONKEY` bigint(20) NOT NULL,\n  `N_NAME` char(25) NOT NULL,\n  `N_REGIONKEY` bigint(20) NOT NULL,\n  PRIMARY KEY (`N_NATIONKEY`) /*T![clustered_index] CLUSTERED */\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin"
+    },
+    {
+      "table": "new_order_part1",
+      "columns": [
+        "no_o_id",
+        "no_d_id",
+        "no_w_id"
+      ],
+      "partition_keys": [
+        "no_d_id"
+      ],
+      "tiflash": false,
+      "ddl": "CREATE TABLE `new_order_part1` (\n  `no_o_id` int(11) NOT NULL,\n  `no_d_id` int(11) NOT NULL,\n  `no_w_id` int(11) NOT NULL,\n  PRIMARY KEY (`no_w_id`,`no_d_id`,`no_o_id`) /*T![clustered_index] CLUSTERED */\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin\nPARTITION BY RANGE COLUMNS(no_d_id)\n(PARTITION `new_order_part1_p0` VALUES LESS THAN (3),\n PARTITION `new_order_part1_p1` VALUES LESS THAN (5),\n PARTITION `new_order_part1_p2` VALUES LESS THAN (7),\n PARTITION `new_order_part1_p3` VALUES LESS THAN (MAXVALUE))"
+    },
+    {
+      "table": "new_order_part2",
+      "columns": [
+        "no_o_id",
+        "no_d_id",
+        "no_w_id"
+      ],
+      "partition_keys": [],
+      "tiflash": true,
+      "ddl": "CREATE TABLE `new_order_part2` (\n  `no_o_id` int(11) NOT NULL,\n  `no_d_id` int(11) NOT NULL,\n  `no_w_id` int(11) NOT NULL,\n  PRIMARY KEY (`no_w_id`,`no_d_id`,`no_o_id`) /*T![clustered_index] CLUSTERED */\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin"
+    },
+    {
+      "table": "order_line_part1",
+      "columns": [
+        "ol_o_id",
+        "ol_d_id",
+        "ol_w_id",
+        "ol_number"
+      ],
+      "partition_keys": [],
+      "tiflash": false,
+      "ddl": "CREATE TABLE `order_line_part1` (\n  `ol_o_id` int(11) NOT NULL,\n  `ol_d_id` int(11) NOT NULL,\n  `ol_w_id` int(11) NOT NULL,\n  `ol_number` int(11) NOT NULL,\n  PRIMARY KEY (`ol_w_id`,`ol_d_id`,`ol_o_id`,`ol_number`) /*T![clustered_index] CLUSTERED */\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin"
+    },
+    {
+      "table": "order_line_part2",
+      "columns": [
+        "ol_o_id",
+        "ol_d_id",
+        "ol_w_id",
+        "ol_number",
+        "ol_i_id",
+        "ol_supply_w_id",
+        "ol_delivery_d",
+        "ol_quantity",
+        "ol_amount",
+        "ol_dist_info"
+      ],
+      "partition_keys": [
+        "ol_delivery_d"
+      ],
+      "tiflash": true,
+      "ddl": "CREATE TABLE `order_line_part2` (\n  `ol_o_id` int(11) NOT NULL,\n  `ol_d_id` int(11) NOT NULL,\n  `ol_w_id` int(11) NOT NULL,\n  `ol_number` int(11) NOT NULL,\n  `ol_i_id` int(11) NOT NULL,\n  `ol_supply_w_id` int(11) DEFAULT NULL,\n  `ol_delivery_d` datetime DEFAULT NULL,\n  `ol_quantity` int(11) DEFAULT NULL,\n  `ol_amount` decimal(6,2) DEFAULT NULL,\n  `ol_dist_info` char(24) DEFAULT NULL,\n  KEY `pk_order_line_part2` (`ol_w_id`, `ol_d_id`, `ol_o_id`, `ol_number`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin\nPARTITION BY RANGE COLUMNS(ol_delivery_d)\n(PARTITION `order_line_part2_p0` VALUES LESS THAN ('2024-10-25 10:50:21'),\n PARTITION `order_line_part2_p1` VALUES LESS THAN ('2024-10-27 04:36:42'),\n PARTITION `order_line_part2_p2` VALUES LESS THAN ('2024-10-28 22:23:03'),\n PARTITION `order_line_part2_p3` VALUES LESS THAN (MAXVALUE))"
+    },
+    {
+      "table": "orders_part1",
+      "columns": [
+        "o_id",
+        "o_d_id",
+        "o_w_id"
+      ],
+      "partition_keys": [],
+      "tiflash": false,
+      "ddl": "CREATE TABLE `orders_part1` (\n  `o_id` int(11) NOT NULL,\n  `o_d_id` int(11) NOT NULL,\n  `o_w_id` int(11) NOT NULL,\n  PRIMARY KEY (`o_w_id`,`o_d_id`,`o_id`) /*T![clustered_index] CLUSTERED */\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin"
+    },
+    {
+      "table": "orders_part2",
+      "columns": [
+        "o_id",
+        "o_d_id",
+        "o_w_id",
+        "o_c_id",
+        "o_entry_d",
+        "o_carrier_id",
+        "o_ol_cnt",
+        "o_all_local"
+      ],
+      "partition_keys": [
+        "o_ol_cnt",
+        "o_id"
+      ],
+      "tiflash": true,
+      "ddl": "CREATE TABLE `orders_part2` (\n  `o_id` int(11) NOT NULL,\n  `o_d_id` int(11) NOT NULL,\n  `o_w_id` int(11) NOT NULL,\n  `o_c_id` int(11) DEFAULT NULL,\n  `o_entry_d` datetime DEFAULT NULL,\n  `o_carrier_id` int(11) DEFAULT NULL,\n  `o_ol_cnt` int(11) DEFAULT NULL,\n  `o_all_local` int(11) DEFAULT NULL,\n  KEY `pk_orders_part2` (`o_w_id`, `o_d_id`, `o_id`),\n  KEY `idx_order` (`o_w_id`,`o_d_id`,`o_c_id`,`o_id`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin\nPARTITION BY RANGE COLUMNS(o_ol_cnt, o_id)\n(PARTITION `orders_part2_p0` VALUES LESS THAN (5, 751),\n PARTITION `orders_part2_p1` VALUES LESS THAN (9, 1501),\n PARTITION `orders_part2_p2` VALUES LESS THAN (13, 2251),\n PARTITION `orders_part2_p3` VALUES LESS THAN (MAXVALUE, MAXVALUE))"
+    },
+    {
+      "table": "region_part1",
+      "columns": [
+        "r_regionkey",
+        "r_name",
+        "r_comment"
+      ],
+      "partition_keys": [],
+      "tiflash": false,
+      "ddl": "CREATE TABLE `region_part1` (\n  `R_REGIONKEY` bigint(20) NOT NULL,\n  `R_NAME` char(25) NOT NULL,\n  `R_COMMENT` varchar(152) DEFAULT NULL,\n  PRIMARY KEY (`R_REGIONKEY`) /*T![clustered_index] CLUSTERED */\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin"
+    },
+    {
+      "table": "region_part2",
+      "columns": [
+        "r_regionkey"
+      ],
+      "partition_keys": [],
+      "tiflash": true,
+      "ddl": "CREATE TABLE `region_part2` (\n  `R_REGIONKEY` bigint(20) NOT NULL,\n  PRIMARY KEY (`R_REGIONKEY`) /*T![clustered_index] CLUSTERED */\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin"
+    },
+    {
+      "table": "stock_part1",
+      "columns": [
+        "s_i_id",
+        "s_w_id",
+        "s_dist_01",
+        "s_dist_02",
+        "s_dist_03",
+        "s_dist_04",
+        "s_dist_05",
+        "s_dist_06",
+        "s_dist_07",
+        "s_dist_08",
+        "s_dist_09",
+        "s_dist_10",
+        "s_data"
+      ],
+      "partition_keys": [],
+      "tiflash": false,
+      "ddl": "CREATE TABLE `stock_part1` (\n  `s_i_id` int(11) NOT NULL,\n  `s_w_id` int(11) NOT NULL,\n  `s_dist_01` char(24) DEFAULT NULL,\n  `s_dist_02` char(24) DEFAULT NULL,\n  `s_dist_03` char(24) DEFAULT NULL,\n  `s_dist_04` char(24) DEFAULT NULL,\n  `s_dist_05` char(24) DEFAULT NULL,\n  `s_dist_06` char(24) DEFAULT NULL,\n  `s_dist_07` char(24) DEFAULT NULL,\n  `s_dist_08` char(24) DEFAULT NULL,\n  `s_dist_09` char(24) DEFAULT NULL,\n  `s_dist_10` char(24) DEFAULT NULL,\n  `s_data` varchar(50) DEFAULT NULL,\n  PRIMARY KEY (`s_w_id`,`s_i_id`) /*T![clustered_index] CLUSTERED */\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin"
+    },
+    {
+      "table": "stock_part2",
+      "columns": [
+        "s_i_id",
+        "s_w_id",
+        "s_quantity",
+        "s_ytd",
+        "s_order_cnt",
+        "s_remote_cnt"
+      ],
+      "partition_keys": [],
+      "tiflash": true,
+      "ddl": "CREATE TABLE `stock_part2` (\n  `s_i_id` int(11) NOT NULL,\n  `s_w_id` int(11) NOT NULL,\n  `s_quantity` int(11) DEFAULT NULL,\n  `s_ytd` int(11) DEFAULT NULL,\n  `s_order_cnt` int(11) DEFAULT NULL,\n  `s_remote_cnt` int(11) DEFAULT NULL,\n  PRIMARY KEY (`s_w_id`,`s_i_id`) /*T![clustered_index] CLUSTERED */\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin"
+    },
+    {
+      "table": "supplier_part1",
+      "columns": [
+        "s_suppkey",
+        "s_acctbal"
+      ],
+      "partition_keys": [],
+      "tiflash": false,
+      "ddl": "CREATE TABLE `supplier_part1` (\n  `S_SUPPKEY` bigint(20) NOT NULL,\n  `S_ACCTBAL` decimal(15,2) NOT NULL,\n  PRIMARY KEY (`S_SUPPKEY`) /*T![clustered_index] CLUSTERED */\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin"
+    },
+    {
+      "table": "supplier_part2",
+      "columns": [
+        "s_suppkey",
+        "s_name",
+        "s_address",
+        "s_nationkey",
+        "s_phone",
+        "s_comment"
+      ],
+      "partition_keys": [
+        "s_nationkey"
+      ],
+      "tiflash": true,
+      "ddl": "CREATE TABLE `supplier_part2` (\n  `S_SUPPKEY` bigint(20) NOT NULL,\n  `S_NAME` char(25) NOT NULL,\n  `S_ADDRESS` varchar(40) NOT NULL,\n  `S_NATIONKEY` bigint(20) NOT NULL,\n  `S_PHONE` char(15) NOT NULL,\n  `S_COMMENT` varchar(101) NOT NULL,\n  KEY `pk_supplier_part2` (`s_suppkey`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin\nPARTITION BY RANGE COLUMNS(s_nationkey)\n(PARTITION `supplier_part2_p0` VALUES LESS THAN (6),\n PARTITION `supplier_part2_p1` VALUES LESS THAN (12),\n PARTITION `supplier_part2_p2` VALUES LESS THAN (18),\n PARTITION `supplier_part2_p3` VALUES LESS THAN (MAXVALUE))"
+    },
+    {
+      "table": "warehouse_part1",
+      "columns": [
+        "w_id",
+        "w_name",
+        "w_street_1",
+        "w_street_2",
+        "w_city",
+        "w_state",
+        "w_zip",
+        "w_tax"
+      ],
+      "partition_keys": [],
+      "tiflash": false,
+      "ddl": "CREATE TABLE `warehouse_part1` (\n  `w_id` int(11) NOT NULL,\n  `w_name` varchar(10) DEFAULT NULL,\n  `w_street_1` varchar(20) DEFAULT NULL,\n  `w_street_2` varchar(20) DEFAULT NULL,\n  `w_city` varchar(20) DEFAULT NULL,\n  `w_state` char(2) DEFAULT NULL,\n  `w_zip` char(9) DEFAULT NULL,\n  `w_tax` decimal(4,4) DEFAULT NULL,\n  PRIMARY KEY (`w_id`) /*T![clustered_index] CLUSTERED */\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin"
+    },
+    {
+      "table": "warehouse_part2",
+      "columns": [
+        "w_id",
+        "w_ytd"
+      ],
+      "partition_keys": [],
+      "tiflash": true,
+      "ddl": "CREATE TABLE `warehouse_part2` (\n  `w_id` int(11) NOT NULL,\n  `w_ytd` decimal(12,2) DEFAULT NULL,\n  PRIMARY KEY (`w_id`) /*T![clustered_index] CLUSTERED */\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin"
+    }
+  ],
+  "notes": [
+    "order_line_part2: PRIMARY KEY ['ol_w_id', 'ol_d_id', 'ol_o_id', 'ol_number'] demoted to non-unique KEY (partition cols ['ol_delivery_d'] not contained)",
+    "orders_part2: PRIMARY KEY ['o_w_id', 'o_d_id', 'o_id'] demoted to non-unique KEY (partition cols ['o_ol_cnt', 'o_id'] not contained)",
+    "supplier_part2: PRIMARY KEY ['s_suppkey'] demoted to non-unique KEY (partition cols ['s_nationkey'] not contained)"
+  ]
+}

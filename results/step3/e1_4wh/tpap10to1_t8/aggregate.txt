@@ -1,0 +1,50 @@
+config: {'tp_clients': 4, 'ap_clients': 4, 'tp_ops': 400, 'ap_ops': 40}
+metric                                                       sync_on                      sync_off           %vs tidb sync_off
+completion_time_s                                88.5588 ± 13.0264             87.5939 ± 12.7910                         -1.1%
+ap_latency_avg_s                                  1.3123 ± 0.4396               1.3078 ± 0.4294                          -0.3%
+ap_latency_p95_s                                  7.1160 ± 2.0875               7.2984 ± 1.8793                           2.6%
+ap_exec_only_avg_s(upstream timer)                0.3401 ± 0.0371               0.3348 ± 0.0474                          -1.5%
+ap_during_tp_latency_avg_s                        1.3123 ± 0.4396               1.3078 ± 0.4294                          -0.3%
+ap_during_tp_n                                  160.0000 ± 0.0000             160.0000 ± 0.0000                           0.0%
+tp_phase_s                                       88.5588 ± 13.0264             87.5939 ± 12.7910                         -1.1%
+tp_throughput_tps                                18.3160 ± 2.7380              18.5078 ± 2.7264                           1.0%
+tp_latency_avg_s                                  0.2188 ± 0.0313               0.2157 ± 0.0314                          -1.4%
+tp_latency_p95_s                                  0.7461 ± 0.0199               0.7294 ± 0.0262                          -2.2%
+tp_failed                                         1.6667 ± 2.8868               2.0000 ± 2.0000                          20.0%
+probe_visible_avg_s                               0.0124 ± 0.0002               0.0130 ± 0.0035                           4.7%
+probe_visible_p95_s                               0.0217 ± 0.0039               0.0587 ± 0.0411                         171.0%
+prom_syncing_freshness_mean_s                     0.0022 ± 0.0004               0.0022 ± 0.0002                           1.0%
+prom_syncing_freshness_p99_s                      0.0158 ± 0.0002               0.0167 ± 0.0017                           6.2%
+prom_wait_index_mean_s                            0.0001 ± 0.0000               0.0001 ± 0.0000                          -0.9%
+upstream_sync_latency_wallclock_s                88.5591 ± 13.0264             87.5942 ± 12.7909                         -1.1%
+
+per-query avg latency (s), mean over reps
+Q1          0.226       0.216
+Q2          0.338       0.302
+Q3          0.376       0.359
+Q4          0.274       0.257
+Q5          0.323       0.336
+Q6          0.216       0.199
+Q7          0.298       0.291
+Q8          0.279       0.299
+Q9          0.874       0.901
+Q10         0.283       0.280
+Q11         0.212       0.212
+Q12         0.270       0.257
+Q13         0.122       0.142
+Q14         0.241       0.247
+Q15         0.267       0.254
+Q16        13.613      14.076
+Q17         0.451       0.455
+Q18         7.466       7.240
+Q19         0.210       0.218
+Q20         0.281       0.261
+Q21         1.046       1.030
+Q22         0.187       0.144
+
+per-txn avg latency (s)
+new_order          0.0840      0.0840
+payment            0.3897      0.3836
+order_status       0.1348      0.1170
+delivery           0.1803      0.1860
+stock_level        0.0763      0.0731

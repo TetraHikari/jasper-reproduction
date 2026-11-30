@@ -1,0 +1,24 @@
+created ch_own.customer cols=21 part=[] tiflash=True load=3.8s
+created ch_own.district_part1 cols=4 part=[] tiflash=False load=0.0s
+created ch_own.district_part2 cols=9 part=[] tiflash=True load=0.1s
+created ch_own.history cols=8 part=[] tiflash=True load=2.7s
+created ch_own.item cols=5 part=[] tiflash=True load=1.1s
+created ch_own.nation cols=4 part=[] tiflash=True load=0.1s
+created ch_own.new_order_part1 cols=3 part=['no_d_id'] tiflash=False load=0.3s
+created ch_own.new_order_part2 cols=3 part=[] tiflash=True load=0.4s
+created ch_own.order_line cols=10 part=[] tiflash=True load=14.2s
+created ch_own.orders_part1 cols=5 part=[] tiflash=False load=2.3s
+created ch_own.orders_part2 cols=6 part=['o_id'] tiflash=True load=1.3s
+created ch_own.region cols=3 part=[] tiflash=True load=0.1s
+created ch_own.stock_part1 cols=3 part=[] tiflash=False load=3.4s
+created ch_own.stock_part2 cols=16 part=[] tiflash=True load=6.4s
+created ch_own.supplier_part1 cols=2 part=[] tiflash=False load=0.1s
+created ch_own.supplier_part2 cols=6 part=['s_nationkey'] tiflash=True load=0.3s
+created ch_own.warehouse cols=9 part=[] tiflash=True load=0.1s
+TiFlash replicas available after 10s
+ANALYZE done
+NOTE customer: full replica -> replica_partition_keys ['c_id', 'c_w_id'] ignored (as upstream)
+NOTE history: full replica -> replica_partition_keys ['h_c_d_id'] ignored (as upstream)
+NOTE order_line: full replica -> replica_partition_keys ['ol_delivery_d'] ignored (as upstream)
+NOTE orders_part2: partition keys ['o_ol_cnt'] not in this part -> dropped (upstream DDL would fail)
+NOTE supplier_part2: PRIMARY KEY ['s_suppkey'] demoted to non-unique KEY (partition cols ['s_nationkey'] not contained)

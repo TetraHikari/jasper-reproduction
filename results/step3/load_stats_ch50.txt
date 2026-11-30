@@ -1,0 +1,27 @@
+# ch50 load stats (2026-11-29T12:52:34+00:00)
+TPCC_PREPARE_S 434
+CH_PREPARE_S 8
+DATE_FIX_S 285
+TIFLASH_SYNC_WAIT_S 0
+ANALYZE_S 18
+## row counts
+warehouse 50
+district 500
+customer 1500000
+history 1500000
+new_order 450000
+orders 1500000
+order_line 14998420
+item 100000
+stock 5000000
+nation 25
+region 5
+supplier 10000
+## TiKV (information_schema.TABLES data+index length, estimate) MB
+0
+## TiFlash (information_schema.TIFLASH_TABLES TOTAL_SIZE) MB
+5344
+## du of cluster data dirs (all DBs)
+20G	/home/ubuntu/.tiup/data/jasper/tikv-0
+4.8G	/home/ubuntu/.tiup/data/jasper/tiflash-0
+/dev/root        97G   33G   65G  34% /

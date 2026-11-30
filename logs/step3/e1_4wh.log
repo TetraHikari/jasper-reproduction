@@ -1,0 +1,33 @@
+13:28:23 start warmup_sync_on --system sync_on --db ch_tidb --tp-db ch_tidb --oltp-module test_tidb --olap-sql /home/ubuntu/Jasper/dev/workload/workloadd.sql --tp-clients 4 --ap-clients 4 --tp-ops 40 --ap-ops 40 --max-w-id 4 --seed 0 --tag warmup_sync_on --out /home/ubuntu/Jasper-repro/results/step3/e1_4wh/tpap1to1_t8
+13:29:17 done warmup_sync_on rc=0 54s
+13:29:27 start warmup_sync_off --system sync_off --db ch_tidb --tp-db ch_row --oltp-module test_tidb --olap-sql /home/ubuntu/Jasper/dev/workload/workloadd.sql --tp-clients 4 --ap-clients 4 --tp-ops 40 --ap-ops 40 --max-w-id 4 --seed 0 --tag warmup_sync_off --out /home/ubuntu/Jasper-repro/results/step3/e1_4wh/tpap1to1_t8
+13:30:20 done warmup_sync_off rc=0 53s
+13:30:30 start sync_on_rep1 --system sync_on --db ch_tidb --tp-db ch_tidb --oltp-module test_tidb --olap-sql /home/ubuntu/Jasper/dev/workload/workloadd.sql --tp-clients 4 --ap-clients 4 --tp-ops 40 --ap-ops 40 --max-w-id 4 --seed 1 --tag sync_on_rep1 --out /home/ubuntu/Jasper-repro/results/step3/e1_4wh/tpap1to1_t8
+13:31:22 done sync_on_rep1 rc=0 52s
+13:31:32 start sync_off_rep1 --system sync_off --db ch_tidb --tp-db ch_row --oltp-module test_tidb --olap-sql /home/ubuntu/Jasper/dev/workload/workloadd.sql --tp-clients 4 --ap-clients 4 --tp-ops 40 --ap-ops 40 --max-w-id 4 --seed 1 --tag sync_off_rep1 --out /home/ubuntu/Jasper-repro/results/step3/e1_4wh/tpap1to1_t8
+13:32:25 done sync_off_rep1 rc=0 53s
+13:32:35 start sync_on_rep2 --system sync_on --db ch_tidb --tp-db ch_tidb --oltp-module test_tidb --olap-sql /home/ubuntu/Jasper/dev/workload/workloadd.sql --tp-clients 4 --ap-clients 4 --tp-ops 40 --ap-ops 40 --max-w-id 4 --seed 2 --tag sync_on_rep2 --out /home/ubuntu/Jasper-repro/results/step3/e1_4wh/tpap1to1_t8
+13:33:17 done sync_on_rep2 rc=0 42s
+13:33:27 start sync_off_rep2 --system sync_off --db ch_tidb --tp-db ch_row --oltp-module test_tidb --olap-sql /home/ubuntu/Jasper/dev/workload/workloadd.sql --tp-clients 4 --ap-clients 4 --tp-ops 40 --ap-ops 40 --max-w-id 4 --seed 2 --tag sync_off_rep2 --out /home/ubuntu/Jasper-repro/results/step3/e1_4wh/tpap1to1_t8
+13:34:09 done sync_off_rep2 rc=0 42s
+13:34:19 start sync_on_rep3 --system sync_on --db ch_tidb --tp-db ch_tidb --oltp-module test_tidb --olap-sql /home/ubuntu/Jasper/dev/workload/workloadd.sql --tp-clients 4 --ap-clients 4 --tp-ops 40 --ap-ops 40 --max-w-id 4 --seed 3 --tag sync_on_rep3 --out /home/ubuntu/Jasper-repro/results/step3/e1_4wh/tpap1to1_t8
+13:35:13 done sync_on_rep3 rc=0 53s
+13:35:23 start sync_off_rep3 --system sync_off --db ch_tidb --tp-db ch_row --oltp-module test_tidb --olap-sql /home/ubuntu/Jasper/dev/workload/workloadd.sql --tp-clients 4 --ap-clients 4 --tp-ops 40 --ap-ops 40 --max-w-id 4 --seed 3 --tag sync_off_rep3 --out /home/ubuntu/Jasper-repro/results/step3/e1_4wh/tpap1to1_t8
+13:36:15 done sync_off_rep3 rc=0 52s
+13:36:25 start warmup_sync_on --system sync_on --db ch_tidb --tp-db ch_tidb --oltp-module test_tidb --olap-sql /home/ubuntu/Jasper/dev/workload/workloadd.sql --tp-clients 4 --ap-clients 4 --tp-ops 400 --ap-ops 40 --max-w-id 4 --seed 0 --tag warmup_sync_on --out /home/ubuntu/Jasper-repro/results/step3/e1_4wh/tpap10to1_t8
+13:38:13 done warmup_sync_on rc=0 108s
+13:38:23 start warmup_sync_off --system sync_off --db ch_tidb --tp-db ch_row --oltp-module test_tidb --olap-sql /home/ubuntu/Jasper/dev/workload/workloadd.sql --tp-clients 4 --ap-clients 4 --tp-ops 400 --ap-ops 40 --max-w-id 4 --seed 0 --tag warmup_sync_off --out /home/ubuntu/Jasper-repro/results/step3/e1_4wh/tpap10to1_t8
+13:40:11 done warmup_sync_off rc=0 109s
+13:40:21 start sync_on_rep1 --system sync_on --db ch_tidb --tp-db ch_tidb --oltp-module test_tidb --olap-sql /home/ubuntu/Jasper/dev/workload/workloadd.sql --tp-clients 4 --ap-clients 4 --tp-ops 400 --ap-ops 40 --max-w-id 4 --seed 1 --tag sync_on_rep1 --out /home/ubuntu/Jasper-repro/results/step3/e1_4wh/tpap10to1_t8
+13:42:07 done sync_on_rep1 rc=0 106s
+13:42:17 start sync_off_rep1 --system sync_off --db ch_tidb --tp-db ch_row --oltp-module test_tidb --olap-sql /home/ubuntu/Jasper/dev/workload/workloadd.sql --tp-clients 4 --ap-clients 4 --tp-ops 400 --ap-ops 40 --max-w-id 4 --seed 1 --tag sync_off_rep1 --out /home/ubuntu/Jasper-repro/results/step3/e1_4wh/tpap10to1_t8
+13:44:00 done sync_off_rep1 rc=0 103s
+13:44:10 start sync_on_rep2 --system sync_on --db ch_tidb --tp-db ch_tidb --oltp-module test_tidb --olap-sql /home/ubuntu/Jasper/dev/workload/workloadd.sql --tp-clients 4 --ap-clients 4 --tp-ops 400 --ap-ops 40 --max-w-id 4 --seed 2 --tag sync_on_rep2 --out /home/ubuntu/Jasper-repro/results/step3/e1_4wh/tpap10to1_t8
+13:45:42 done sync_on_rep2 rc=0 91s
+13:45:52 start sync_off_rep2 --system sync_off --db ch_tidb --tp-db ch_row --oltp-module test_tidb --olap-sql /home/ubuntu/Jasper/dev/workload/workloadd.sql --tp-clients 4 --ap-clients 4 --tp-ops 400 --ap-ops 40 --max-w-id 4 --seed 2 --tag sync_off_rep2 --out /home/ubuntu/Jasper-repro/results/step3/e1_4wh/tpap10to1_t8
+13:47:23 done sync_off_rep2 rc=0 91s
+13:47:33 start sync_on_rep3 --system sync_on --db ch_tidb --tp-db ch_tidb --oltp-module test_tidb --olap-sql /home/ubuntu/Jasper/dev/workload/workloadd.sql --tp-clients 4 --ap-clients 4 --tp-ops 400 --ap-ops 40 --max-w-id 4 --seed 3 --tag sync_on_rep3 --out /home/ubuntu/Jasper-repro/results/step3/e1_4wh/tpap10to1_t8
+13:49:30 done sync_on_rep3 rc=0 117s
+13:49:40 start sync_off_rep3 --system sync_off --db ch_tidb --tp-db ch_row --oltp-module test_tidb --olap-sql /home/ubuntu/Jasper/dev/workload/workloadd.sql --tp-clients 4 --ap-clients 4 --tp-ops 400 --ap-ops 40 --max-w-id 4 --seed 3 --tag sync_off_rep3 --out /home/ubuntu/Jasper-repro/results/step3/e1_4wh/tpap10to1_t8
+13:51:37 done sync_off_rep3 rc=0 117s
+13:51:47 ALL DONE

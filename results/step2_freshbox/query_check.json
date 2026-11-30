@@ -1,0 +1,675 @@
+{
+ "ch_tidb:/home/ubuntu/Jasper/dev/workload/workloadd.sql": [
+  {
+   "q": 1,
+   "latency_s": 0.031,
+   "rows": 15,
+   "md5": "78c4ff7ef4",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 2,
+   "latency_s": 0.162,
+   "rows": 956,
+   "md5": "55cfcfd9f0",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 3,
+   "latency_s": 0.054,
+   "rows": 360,
+   "md5": "9c228200ec",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 4,
+   "latency_s": 0.045,
+   "rows": 11,
+   "md5": "cf448672a3",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 5,
+   "latency_s": 0.088,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 6,
+   "latency_s": 0.028,
+   "rows": 1,
+   "md5": "8a5f5cb1eb",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 7,
+   "latency_s": 0.078,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 8,
+   "latency_s": 0.057,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [
+    "tiflash",
+    "tikv"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 9,
+   "latency_s": 0.38,
+   "rows": 25,
+   "md5": "534e0f93b5",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 10,
+   "latency_s": 0.072,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 11,
+   "latency_s": 0.048,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [],
+   "mpp": false
+  },
+  {
+   "q": 12,
+   "latency_s": 0.052,
+   "rows": 11,
+   "md5": "c0707bd53d",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 13,
+   "latency_s": 0.026,
+   "rows": 16,
+   "md5": "f8176dc05c",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 14,
+   "latency_s": 0.041,
+   "rows": 1,
+   "md5": "fd44bede8a",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 15,
+   "latency_s": 0.137,
+   "rows": 9999,
+   "md5": "c2527cfb4a",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 16,
+   "latency_s": 0.891,
+   "rows": 99980,
+   "md5": "1721de357d",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 17,
+   "latency_s": 0.101,
+   "rows": 1,
+   "md5": "fd44bede8a",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 18,
+   "latency_s": 0.48,
+   "rows": 36000,
+   "md5": "a0e28fd19f",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 19,
+   "latency_s": 0.031,
+   "rows": 1,
+   "md5": "e7672f9eb6",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 20,
+   "latency_s": 0.051,
+   "rows": 5,
+   "md5": "bcce4cdc1c",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 21,
+   "latency_s": 0.521,
+   "rows": 396,
+   "md5": "e3be494760",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 22,
+   "latency_s": 0.031,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [
+    "tiflash",
+    "tikv"
+   ],
+   "mpp": true
+  }
+ ],
+ "ch_test:/home/ubuntu/Jasper-repro/sql/workloadd_rewrite_0325_casefixed.sql": [
+  {
+   "q": 1,
+   "latency_s": 0.018,
+   "rows": 15,
+   "md5": "78c4ff7ef4",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 2,
+   "latency_s": 0.062,
+   "rows": 956,
+   "md5": "55cfcfd9f0",
+   "engines": [
+    "tiflash",
+    "tikv"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 3,
+   "latency_s": 0.061,
+   "rows": 360,
+   "md5": "9c228200ec",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 4,
+   "latency_s": 0.045,
+   "rows": 11,
+   "md5": "cf448672a3",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 5,
+   "latency_s": 0.081,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [
+    "tiflash",
+    "tikv"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 6,
+   "latency_s": 0.026,
+   "rows": 1,
+   "md5": "8a5f5cb1eb",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 7,
+   "latency_s": 0.077,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 8,
+   "latency_s": 0.073,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [
+    "tiflash",
+    "tikv"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 9,
+   "latency_s": 0.343,
+   "rows": 25,
+   "md5": "534e0f93b5",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 10,
+   "latency_s": 0.068,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 11,
+   "latency_s": 0.062,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [],
+   "mpp": false
+  },
+  {
+   "q": 12,
+   "latency_s": 0.054,
+   "rows": 11,
+   "md5": "c0707bd53d",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 13,
+   "latency_s": 0.033,
+   "rows": 16,
+   "md5": "f8176dc05c",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 14,
+   "latency_s": 0.024,
+   "rows": 1,
+   "md5": "fd44bede8a",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 15,
+   "latency_s": 0.133,
+   "rows": 9999,
+   "md5": "c2527cfb4a",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 16,
+   "latency_s": 0.871,
+   "rows": 99980,
+   "md5": "1721de357d",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 17,
+   "latency_s": 0.098,
+   "rows": 1,
+   "md5": "fd44bede8a",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 18,
+   "latency_s": 0.488,
+   "rows": 36000,
+   "md5": "a0e28fd19f",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 19,
+   "latency_s": 0.043,
+   "rows": 1,
+   "md5": "e7672f9eb6",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 20,
+   "latency_s": 0.049,
+   "rows": 5,
+   "md5": "bcce4cdc1c",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 21,
+   "latency_s": 0.345,
+   "rows": 396,
+   "md5": "e3be494760",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 22,
+   "latency_s": 0.024,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [
+    "tiflash",
+    "tikv"
+   ],
+   "mpp": true
+  }
+ ],
+ "ch_test:/home/ubuntu/Jasper/dev/workload/workloadd_rewrite_0325.sql": [
+  {
+   "q": 1,
+   "latency_s": 0.018,
+   "rows": 15,
+   "md5": "78c4ff7ef4",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 2,
+   "latency_s": 0.026,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [
+    "tiflash",
+    "tikv"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 3,
+   "latency_s": 0.013,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [
+    "tiflash",
+    "tikv"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 4,
+   "latency_s": 0.041,
+   "rows": 11,
+   "md5": "cf448672a3",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 5,
+   "latency_s": 0.085,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [
+    "tiflash",
+    "tikv"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 6,
+   "latency_s": 0.025,
+   "rows": 1,
+   "md5": "8a5f5cb1eb",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 7,
+   "latency_s": 0.069,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [
+    "tiflash",
+    "tikv"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 8,
+   "latency_s": 0.076,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [
+    "tiflash",
+    "tikv"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 9,
+   "latency_s": 0.253,
+   "rows": 24,
+   "md5": "70e16a6b1c",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 10,
+   "latency_s": 0.072,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 11,
+   "latency_s": 0.059,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [],
+   "mpp": false
+  },
+  {
+   "q": 12,
+   "latency_s": 0.049,
+   "rows": 11,
+   "md5": "c0707bd53d",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 13,
+   "latency_s": 0.031,
+   "rows": 16,
+   "md5": "f8176dc05c",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 14,
+   "latency_s": 0.026,
+   "rows": 1,
+   "md5": "fd44bede8a",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 15,
+   "latency_s": 0.14,
+   "rows": 9999,
+   "md5": "c2527cfb4a",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 16,
+   "latency_s": 0.862,
+   "rows": 99980,
+   "md5": "1721de357d",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 17,
+   "latency_s": 0.09,
+   "rows": 1,
+   "md5": "fd44bede8a",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 18,
+   "latency_s": 0.473,
+   "rows": 36000,
+   "md5": "a0e28fd19f",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 19,
+   "latency_s": 0.043,
+   "rows": 1,
+   "md5": "e7672f9eb6",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 20,
+   "latency_s": 0.042,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [
+    "tiflash"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 21,
+   "latency_s": 0.025,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [
+    "tiflash",
+    "tikv"
+   ],
+   "mpp": true
+  },
+  {
+   "q": 22,
+   "latency_s": 0.024,
+   "rows": 0,
+   "md5": "d751713988",
+   "engines": [
+    "tiflash",
+    "tikv"
+   ],
+   "mpp": true
+  }
+ ]
+}

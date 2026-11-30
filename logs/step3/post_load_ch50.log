@@ -1,0 +1,58 @@
+warehouse 1 done 4.6 s
+warehouse 2 done 9.3 s
+warehouse 3 done 13.9 s
+warehouse 4 done 18.8 s
+warehouse 5 done 23.5 s
+warehouse 6 done 28.5 s
+warehouse 7 done 33.7 s
+warehouse 8 done 38.9 s
+warehouse 9 done 44.3 s
+warehouse 10 done 49.5 s
+warehouse 11 done 54.7 s
+warehouse 12 done 59.5 s
+warehouse 13 done 64.8 s
+warehouse 14 done 69.9 s
+warehouse 15 done 75.0 s
+warehouse 16 done 80.2 s
+warehouse 17 done 85.4 s
+warehouse 18 done 90.7 s
+warehouse 19 done 95.9 s
+warehouse 20 done 101.1 s
+warehouse 21 done 106.8 s
+warehouse 22 done 112.3 s
+warehouse 23 done 118.5 s
+warehouse 24 done 124.3 s
+warehouse 25 done 129.7 s
+warehouse 26 done 135.8 s
+warehouse 27 done 141.0 s
+warehouse 28 done 146.2 s
+warehouse 29 done 151.5 s
+warehouse 30 done 156.8 s
+warehouse 31 done 162.1 s
+warehouse 32 done 167.0 s
+warehouse 33 done 172.0 s
+warehouse 34 done 177.1 s
+warehouse 35 done 182.1 s
+warehouse 36 done 187.4 s
+warehouse 37 done 192.6 s
+warehouse 38 done 198.0 s
+warehouse 39 done 203.3 s
+warehouse 40 done 209.0 s
+warehouse 41 done 214.4 s
+warehouse 42 done 219.7 s
+warehouse 43 done 225.0 s
+warehouse 44 done 230.0 s
+warehouse 45 done 235.1 s
+warehouse 46 done 240.2 s
+warehouse 47 done 245.3 s
+warehouse 48 done 250.4 s
+warehouse 49 done 255.4 s
+warehouse 50 done 260.4 s
+SELECT MIN(o_entry_d), MAX(o_entry_d), AVG(o_entry_d > '2024-10-28 17:00:00') FROM orders -> [(datetime.datetime(2024, 10, 23, 17, 3, 47), datetime.datetime(2024, 10, 30, 16, 9, 24), Decimal('0.2820'))]
+SELECT COUNT(ol_delivery_d), AVG(ol_delivery_d > '2024-10-28 17:00:00'), SUM(ol_delivery_d >= '2024-10-23 17:00:00' AND ol_delivery_d < '2024-10-28 17:00:00') FROM order_line -> [(10500094, Decimal('0.2819'), Decimal('7540536'))]
+SELECT COUNT(*) FROM order_line ol JOIN orders o ON o.o_w_id=ol.ol_w_id AND o.o_d_id=ol.ol_d_id AND o.o_id=ol.ol_o_id WHERE ol.ol_delivery_d <> o.o_entry_d -> [(0,)]
+total 284.8 s
+DATE_FIX_S 285
+TIFLASH_SYNC_WAIT_S 0
+ANALYZE_S 18
+POST_LOAD_DONE

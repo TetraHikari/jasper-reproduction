@@ -1,0 +1,123 @@
+{
+  "completion_time_s": 1.8497767448425293,
+  "tp_phase_s": 1.012648105621338,
+  "tp_committed": 20,
+  "tp_failed": 0,
+  "tp_throughput_tps": 19.750197417027167,
+  "tp_latency_avg_s": 0.09785683155059814,
+  "tp_latency_p95_s": 0.132676362991333,
+  "ap_done": 10,
+  "ap_failed": 0,
+  "ap_latency_avg_s": 0.3434727191925049,
+  "ap_latency_p95_s": 0.7321362495422363,
+  "ap_exec_only_avg_s": 0.27120256423950195,
+  "ap_throughput_qps": 5.406057800154308,
+  "ap_during_tp_n": 8,
+  "ap_during_tp_latency_avg_s": 0.37463822960853577,
+  "per_txn": {
+    "new_order": {
+      "n": 8,
+      "avg_s": 0.0809430480003357,
+      "p95_s": 0.132676362991333
+    },
+    "payment": {
+      "n": 12,
+      "avg_s": 0.10913268725077312,
+      "p95_s": 0.11616945266723633
+    }
+  },
+  "per_query": {
+    "Q5": {
+      "n": 2,
+      "avg_s": 0.21881067752838135,
+      "p95_s": 0.22629618644714355,
+      "rows": 0
+    },
+    "Q6": {
+      "n": 1,
+      "avg_s": 0.22835445404052734,
+      "p95_s": 0.22835445404052734,
+      "rows": 1
+    },
+    "Q11": {
+      "n": 2,
+      "avg_s": 0.20191550254821777,
+      "p95_s": 0.23895907402038574,
+      "rows": 192
+    },
+    "Q17": {
+      "n": 2,
+      "avg_s": 0.38709259033203125,
+      "p95_s": 0.4727492332458496,
+      "rows": 1
+    },
+    "Q18": {
+      "n": 2,
+      "avg_s": 0.6907413005828857,
+      "p95_s": 0.7321362495422363,
+      "rows": 36000
+    },
+    "Q19": {
+      "n": 1,
+      "avg_s": 0.20925259590148926,
+      "p95_s": 0.20925259590148926,
+      "rows": 1
+    }
+  },
+  "errors": {},
+  "freshness_probe": {
+    "n": 2,
+    "avg_s": 0.010468482971191406,
+    "p95_s": 0.014566898345947266,
+    "max_s": 0.014566898345947266
+  },
+  "prometheus": {
+    "tiflash_syncing_data_freshness_s": {
+      "mean": NaN,
+      "count": NaN,
+      "p50": NaN,
+      "p95": NaN,
+      "p99": NaN
+    },
+    "tiflash_raft_wait_index_duration_s": {
+      "mean": NaN,
+      "count": NaN,
+      "p50": NaN,
+      "p95": NaN,
+      "p99": NaN
+    },
+    "tiflash_raft_read_index_duration_s": {
+      "mean": NaN,
+      "count": NaN,
+      "p50": NaN,
+      "p95": NaN,
+      "p99": NaN
+    },
+    "upstream_sync_latency_wallclock_s": 1.8501317501068115
+  },
+  "system": "smoke",
+  "db": "ch_tidb",
+  "oltp_module": "test_tidb",
+  "olap_sql": "/home/ubuntu/Jasper/dev/workload/workloadd.sql",
+  "tp_clients": 2,
+  "ap_clients": 2,
+  "tp_ops": 10,
+  "ap_ops": 5,
+  "seed": 9,
+  "tag": "smoke_mp",
+  "max_w_id": 4,
+  "tp_db": "ch_tidb",
+  "t_start_unix": 1795964115.396262,
+  "t_end_unix": 1795964117.2463937,
+  "driver": "mp",
+  "rss_peak_mb": {
+    "pd": 160.7,
+    "tikv": 1960.0,
+    "tidb": 340.2,
+    "prometheus": 303.2,
+    "tiflash": 2777.6,
+    "clients_total": 99.8,
+    "client_max": 28.4,
+    "host_used": 6384.1
+  }
+}
